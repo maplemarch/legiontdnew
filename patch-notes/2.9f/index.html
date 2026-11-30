@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-en="Patch Notes 2.9f — Legion TD NewEdition">Patch Notes 2.9f — Legion TD NewEdition</title>
-    <meta name="description" content="Legion TD NewEdition 2.9f ปรับ Shockwave Dark Presence แชมเปี้ยน Maverick Flame Slayer Thunderbird Archdruid Archmage Phoenix Death Dragon Blood Mage Crystal Frozen Naga Royal Guard Trident Doppelganger Violet Seer of Darkness Pandaren Flying Sheep Charmcaster Warden ตัวส่ง เลือดครีป และ income อัพ King">
+    <meta name="description" content="Legion TD NewEdition 2.9f ปรับ Shockwave Dark Presence แชมเปี้ยน Maverick Flame Slayer Thunderbird Archdruid Archmage Phoenix Death Dragon Blood Mage Crystal Frozen Naga Royal Guard Trident Doppelganger Violet Seer of Darkness Pandaren Flying Sheep Charmcaster Warden ตัวส่ง เลือดครีป FINAL WAVE สู้ในเลน Hero ห้ามซ้ำในทีม และ income อัพ King">
     <link rel="canonical" href="https://ltdnew.online/patch-notes/2.9f/">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Patch Notes 2.9f — Legion TD NewEdition">
@@ -80,7 +80,8 @@
             <a href="#s3" class="toc-link" data-en="⚔️ Units">⚔️ ยูนิต</a>
             <a href="#s4" class="toc-link" data-en="📦 Sends">📦 ตัวส่ง</a>
             <a href="#s5" class="toc-link" data-en="👾 Creeps">👾 ครีป</a>
-            <a href="#s6" class="toc-link" data-en="🐞 Bug fixes">🐞 แก้บัค</a>
+            <a href="#s6" class="toc-link" data-en="🎮 Gameplay">🎮 ระบบเกม</a>
+            <a href="#s7" class="toc-link" data-en="🐞 Bug fixes">🐞 แก้บัค</a>
         </div>
     </div>
 </nav>
@@ -518,6 +519,9 @@
             <div class="card-body">
                 <ul>
                     <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;10&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;15&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">10</span> <span class="arrow">→</span> <span class="new-val-down"><b>15</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;10&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;15&lt;/b&gt;&lt;/span&gt;">ใช้มานา: <span class="old-val">10</span> <span class="arrow">→</span> <span class="new-val-down"><b>15</b></span></li>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;4.5 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;5 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">4.5 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>5 วิ</b></span></li>
+                    <li data-en="First target damage: &lt;span class=&quot;old-val&quot;&gt;250&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;400&lt;/b&gt;&lt;/span&gt;">ดาเมจเป้าแรก: <span class="old-val">250</span> <span class="arrow">→</span> <span class="new-val-up"><b>400</b></span></li>
                 </ul>
             </div>
         </div>
@@ -615,6 +619,53 @@
     <div class="section-header">
         <div class="section-number">6</div>
         <div class="section-title-group">
+            <h2 class="section-title" data-en="Gameplay">ระบบเกม</h2>
+            <div class="section-subtitle">Gameplay</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btndoom-3d3e9b0eaf.png" alt="FINAL WAVE" onerror="this.parentElement.innerHTML='<div class=img-fallback>🔥</div>'"></div>
+                <div>
+                    <div class="card-name">FINAL WAVE</div>
+                    <div class="card-type" data-en="Wave 20">เวฟ 20</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Fighters &lt;b&gt;no longer teleport to the King&lt;/b&gt;; they fight the Legion &lt;b&gt;in their own lane&lt;/b&gt; (they all used to teleport to the King at the start)">ตัวสู้<b>ไม่วาร์ปไปคิงแล้ว</b> สู้กับ Legion <b>ในเลนตัวเอง</b> (เดิมทุกตัววาร์ปไปคิงตอนเริ่ม)</li>
+                    <li data-en="When a lane is &lt;b&gt;cleared&lt;/b&gt;, its fighters walk to the &lt;b&gt;creep spawn&lt;/b&gt; and &lt;b&gt;teleport to help the King&lt;/b&gt;">เลนไหน<b>ฆ่าหมดแล้ว</b> ตัวสู้เดินไป<b>จุดเกิดครีป</b> แล้ว<b>วาร์ปไปช่วยคิง</b></li>
+                    <li data-en="Before the next Legion arrives, fighters still on the way are &lt;b&gt;teleported to the King at once&lt;/b&gt;">ก่อน Legion ชุดใหม่เกิด ตัวสู้ที่ยังเดินไม่ถึง<b>ถูกวาร์ปไปคิงทันที</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnaltarofkings-7658b3ac28.png" alt="Hero (Altar of Heroes)" onerror="this.parentElement.innerHTML='<div class=img-fallback>🦸</div>'"></div>
+                <div>
+                    <div class="card-name">Hero (Altar of Heroes)</div>
+                    <div class="card-type" data-en="Hero">Hero</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;One of each Hero per team&lt;/b&gt;: once a teammate builds a Hero, the rest of the team &lt;b&gt;cannot build that Hero&lt;/b&gt; (e.g. Red builds Paladin, teammates cannot)"><b>Hero ห้ามซ้ำในทีม</b>: มีคนในทีมสร้าง Hero ตัวไหนแล้ว คนอื่นในทีม<b>สร้างตัวนั้นไม่ได้</b> (เช่น แดงสร้าง Paladin แล้ว เพื่อนในทีมสร้าง Paladin ไม่ได้)</li>
+                    <li data-en="The other team can still build the same Hero">ทีมตรงข้ามยังสร้างตัวเดียวกันได้</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 7 ─────────── -->
+<section class="section reveal" id="s7">
+    <div class="section-header">
+        <div class="section-number">7</div>
+        <div class="section-title-group">
             <h2 class="section-title" data-en="Bug fixes">แก้บัค</h2>
             <div class="section-subtitle">Bug fixes</div>
         </div>
@@ -626,7 +677,7 @@
                 <div class="card-icon"><div class=img-fallback>🐞</div></div>
                 <div>
                     <div class="card-name" data-en="Bug fixes">แก้บัค</div>
-                    <div class="card-type" data-en="Ogre Mage · FINAL WAVE · Crystal Frozen · Holy Knight · Overload · Skill tooltips">Ogre Mage · FINAL WAVE · Crystal Frozen · Holy Knight · Overload · คำอธิบายสกิล</div>
+                    <div class="card-type" data-en="Ogre Mage · FINAL WAVE · Crystal Frozen · Holy Knight · Overload · Charmcaster · Skill tooltips">Ogre Mage · FINAL WAVE · Crystal Frozen · Holy Knight · Overload · Charmcaster · คำอธิบายสกิล</div>
                 </div>
                 <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
             </div>
@@ -639,6 +690,7 @@
                     <li data-en="&lt;b&gt;Crystal Frozen&lt;/b&gt;: Frost Nova &lt;b&gt;no longer stalls&lt;/b&gt; on Magic Immune targets (casts on the nearest non-immune enemy)"><b>Crystal Frozen</b>: Frost Nova <b>ไม่ค้าง</b>ตอนตีตัว Magic Immune แล้ว (เปลี่ยนไปร่ายใส่ตัวใกล้สุดที่ไม่ Immune)</li>
                     <li data-en="&lt;b&gt;Holy Knight&lt;/b&gt;: Holy Hammer &lt;b&gt;no longer fires at the start of a fight&lt;/b&gt;; it casts when a nearby ally is below &lt;b&gt;50%&lt;/b&gt; HP or allies are missing &lt;b&gt;1500&lt;/b&gt; HP in total (was: any ally missing 300)"><b>Holy Knight</b>: Holy Hammer <b>ไม่รีบฮีลตั้งแต่ต้นไฟต์</b> แล้ว ร่ายเมื่อพวกใกล้ๆ เลือดต่ำกว่า <b>50%</b> หรือเลือดหายรวมถึง <b>1500</b> (เดิมแค่ตัวเดียวหาย 300 ก็ร่าย)</li>
                     <li data-en="&lt;b&gt;Overload&lt;/b&gt; (Doomsday Machine · Egg Sack · Sky Dragon): hits &lt;b&gt;no longer heal&lt;/b&gt; it (they sometimes did); it still takes no damage for 2.5 sec and creeps keep attacking it"><b>Overload</b> (Doomsday Machine · Egg Sack · Sky Dragon): โดนตี<b>ไม่ฮีลแล้ว</b> (เดิมบางครั้งโดนตีแล้วกลายเป็นฮีล) ยังไม่เข้าดาเมจ 2.5 วิ และครีปยังตีตัวเดิมเหมือนเดิม</li>
+                    <li data-en="&lt;b&gt;Charmcaster&lt;/b&gt;: removed &lt;b&gt;an Archdruid skill it had by mistake&lt;/b&gt; (it sometimes cast the wrong skill)"><b>Charmcaster</b>: เอา<b>สกิลของ Archdruid ที่ติดมาผิด</b>ออก (เดิมบางครั้งยิงสกิลผิดตัว)</li>
                 </ul>
             </div>
         </div>
