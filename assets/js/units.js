@@ -214,7 +214,7 @@
     });
 
     /* ── โหลดข้อมูล ── */
-    fetch(window.LTD_PATCH === '2.9c' ? '../assets/data/units-29c.json?v=1de4fcf1' : '../assets/data/units-29e.json?v=f4e9083a')
+    fetch(window.LTD_PATCH === '2.9c' ? '../assets/data/units-29c.json?v=382495cd' : window.LTD_PATCH === '2.9f' ? '../assets/data/units-29f.json?v=2514f3c0' : '../assets/data/units-29e.json?v=464139c8')
         .then((r) => {
             if (!r.ok) throw new Error(t('โหลดข้อมูลไม่สำเร็จ ', 'Load failed ') + r.status);
             return r.json();
