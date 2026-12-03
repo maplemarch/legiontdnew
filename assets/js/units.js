@@ -214,7 +214,7 @@
     });
 
     /* ── โหลดข้อมูล ── */
-    fetch(window.LTD_PATCH === '2.9e' ? '../assets/data/units-29e.json?v=464139c8' : '../assets/data/units-29f.json?v=8935f8a8')
+    fetch(window.LTD_PATCH === '2.9e' ? '../assets/data/units-29e.json?v=464139c8' : '../assets/data/units-29f.json?v=00d9677b')
         .then((r) => {
             if (!r.ok) throw new Error(t('โหลดข้อมูลไม่สำเร็จ ', 'Load failed ') + r.status);
             return r.json();
