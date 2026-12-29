@@ -480,7 +480,7 @@
         sendDlg.querySelector('.unit-dialog-close').addEventListener('click', () => sendDlg.close());
     }
 
-    fetch(window.LTD_PATCH === '2.9e' ? '../assets/data/game-29e.json?v=5689372e' : '../assets/data/game-29f.json?v=255ba2ed')
+    fetch(window.LTD_PATCH === '2.9f' ? '../assets/data/game-29f.json?v=255ba2ed' : '../assets/data/game-29g.json?v=5f0af7d3')
         .then((r) => r.json())
         .then((g) => {
             data = g;

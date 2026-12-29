@@ -49,7 +49,7 @@
         <button class="unit-card" type="button" data-id="${esc(u.id)}">
             ${iconTag(u, 'unit-card-icon')}
             <span class="unit-card-name">${esc(u.name)}</span>
-            ${u.cost || +u.food ? `<span class="unit-card-meta">${u.cost ? `<span class="unit-card-cost"><i class="ph ph-coins" aria-hidden="true"></i>${esc(u.cost)}</span>` : ''}${+u.food ? `<span class="unit-card-food"><i class="ph ph-fork-knife" aria-hidden="true"></i>${esc(u.food)}</span>` : ''}</span>` : ''}
+            ${u.cost || +u.food ? `<span class="unit-card-meta">${+u.cost || (u.cost && !u.wood) ? `<span class="unit-card-cost"><i class="ph ph-coins" aria-hidden="true"></i>${esc(u.cost)}</span>` : ''}${u.wood ? `<span class="unit-card-cost"><i class="ph ph-tree" aria-hidden="true"></i>${esc(u.wood)}</span>` : ''}${+u.food ? `<span class="unit-card-food"><i class="ph ph-fork-knife" aria-hidden="true"></i>${esc(u.food)}</span>` : ''}</span>` : ''}
         </button>`;
 
     const render = (list) => {
@@ -110,7 +110,8 @@
 
         const stats = [
             statHtml(t('ระดับ', 'Level'), u.level, 'ph-stack'),
-            statHtml(t('ค่าใช้จ่าย', 'Cost'), u.cost, 'ph-coins'),
+            statHtml(t('ค่าใช้จ่าย', 'Cost'), +u.cost || !u.wood ? u.cost : '', 'ph-coins'),
+            statHtml(t('ไม้', 'Lumber'), u.wood, 'ph-tree'),
             statHtml(t('อาหาร', 'Food'), +u.food ? u.food : '', 'ph-fork-knife'),
             statHtml(t('พลังชีวิต', 'HP'), u.hp, 'ph-heart'),
             statHtml(t('มานา (เริ่ม / สูงสุด)', 'Mana (start / max)'), u.mana ? `${u.mana0 || 0} / ${u.mana}` : '', 'ph-drop'),
@@ -214,7 +215,7 @@
     });
 
     /* ── โหลดข้อมูล ── */
-    fetch(window.LTD_PATCH === '2.9e' ? '../assets/data/units-29e.json?v=464139c8' : '../assets/data/units-29f.json?v=f272a884')
+    fetch(window.LTD_PATCH === '2.9f' ? '../assets/data/units-29f.json?v=f272a884' : '../assets/data/units-29g.json?v=bd14e26f')
         .then((r) => {
             if (!r.ok) throw new Error(t('โหลดข้อมูลไม่สำเร็จ ', 'Load failed ') + r.status);
             return r.json();

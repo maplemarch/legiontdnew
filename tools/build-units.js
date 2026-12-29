@@ -23,6 +23,16 @@ const iconFor = iconResolver(path.join(ROOT, 'assets/img/units'));
 const { balance, weapons, abilities, unitStr, abilStr } = loadMap(SRC);
 const old = JSON.parse(fs.readFileSync(OUT, 'utf8'));
 
+// เพิ่มร่างอัปเกรดที่แมพมีแต่เว็บยังไม่มี (เช่น Tuskarr Chieftain) ไล่จากช่อง Upgrade ของยูนิตที่เว็บมีอยู่แล้ว
+const report0 = [];
+for (let i = 0; i < old.length; i++) {
+    for (const id of (unitStr[old[i].id]?.Upgrade || '').split(',').map((x) => x.trim())) {
+        if (!/^\w{4}$/.test(id) || !balance[id] || old.some((u) => u.id === id)) continue;
+        old.push({ id, base: false, skin: false, stage: (old[i].stage || 1) + 1, skills: [], up: [], from: [] });
+        report0.push(`${id} ${clean(unitStr[id]?.Name)}`);
+    }
+}
+
 // ความสามารถที่ติดอยู่กับยูนิตเกือบทุกตัว เช่น Sell เป็นระบบของแมพ ไม่ใช่สกิลเฉพาะตัว ไม่ต้องแสดง
 const abilCount = {};
 // ฮีโร่เก็บสกิลไว้ใน heroAbilList แยกจาก abilList ต้องอ่านทั้งสองช่อง
@@ -64,6 +74,7 @@ for (const u of old) {
         tip: clean(s.Tip) || u.tip,
         desc: clean(s.Ubertip) || u.desc,
         cost: num(b.goldcost),
+        wood: +b.lumbercost > 0 ? String(+b.lumbercost) : undefined,
         food: String(+(b.fused || 0)),
         hp: num(b.HP),
         // มานา: สูงสุด / ตอนเกิด / ฟื้นต่อวิ (ยูนิตไม่มีมานา = ค่าว่าง)
@@ -139,6 +150,7 @@ const noTier = next.filter((u) => !u.tier).map((u) => u.name);
 fs.writeFileSync(OUT, JSON.stringify(next));
 
 console.log(`อัปเดต ${report.updated} ยูนิต`);
+if (report0.length) console.log(`เพิ่มร่างอัปเกรดใหม่ ${report0.length}: ${report0.join(', ')}`);
 console.log(`ค่าต่างจากเดิม ${report.changed.length} ยูนิต`);
 console.log(`Tier 1-6: ${POOLS.map((_, i) => next.filter((u) => u.base && u.tier === i + 1).length).join(' ')} ร่างแรก · Hero ${next.filter((u) => u.tier === 'hero').length} · Dragon ${next.filter((u) => u.tier === 'dragon').length} · ไม่มี Tier: ${noTier.join(', ') || '-'}`);
 report.changed.slice(0, 40).forEach((c) => console.log('  ' + c));
