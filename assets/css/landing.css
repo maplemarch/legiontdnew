@@ -503,7 +503,8 @@
     background: var(--bg-card);
     padding: var(--space-200);
 }
-.file-meta { flex-grow: 1; min-width: 200px; }
+.file-meta { flex: 1 1 200px; min-width: 0; }
+.file-row > .btn { flex-shrink: 0; }
 .file-name { font-size: 1rem; line-height: 24px; font-weight: 600; }
 .file-sub { font-size: 0.75rem; line-height: 16px; color: var(--text-muted); }
 .file-sub a { color: var(--gold-light); text-underline-offset: 2px; }
