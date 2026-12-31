@@ -432,7 +432,7 @@
 
 .faq-item summary {
     list-style: none;
-    cursor: url('../img/cursor-link.svg?v=735ff947') 2 2, pointer;
+    cursor: url('../img/cursor-link.svg?v=54df678c') 2 2, pointer;
     padding: var(--space-200);
     font-size: 1rem;
     line-height: 24px;
@@ -1078,4 +1078,140 @@
 }
 @media (prefers-reduced-motion: reduce) {
     .hero-aura span { animation: none; }
+}
+
+
+/* ===== หน้าดาวน์โหลด: เตือนเรื่อง .mix แล้วแยกเป็นกล่อง Mix กับ แมพ ===== */
+.dl-remind {
+    display: flex;
+    align-items: center;
+    gap: var(--space-200);
+    padding: var(--space-200) var(--space-300);
+    border-radius: var(--radius-2xl);
+    background: var(--gold);
+    color: #1a1204;
+    flex-wrap: wrap;
+}
+.dl-remind > span { flex: 1 1 260px; }
+.dl-how {
+    padding: var(--space-100) var(--space-300);
+    border-radius: var(--radius-full);
+    background: #1a1204;
+    color: var(--gold-light);
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+}
+.dl-how:hover { background: #33250a; }
+.dl-how:focus-visible { outline-color: #1a1204; }
+.dl-remind > i { font-size: 36px; line-height: 1; flex-shrink: 0; }
+.dl-remind strong { display: block; font-size: 1.375rem; line-height: 1.5; font-weight: 700; }
+
+.dl-group {
+    margin-top: var(--space-300);
+    padding: var(--space-300);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-3xl);
+    background: rgba(15, 21, 32, 0.94);
+    scroll-margin-top: calc(var(--nav-h) + var(--space-200));
+}
+.dl-head { display: flex; align-items: center; gap: var(--space-200); color: var(--text-secondary); }
+.dl-step {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: var(--radius-2xl);
+    background: rgba(240, 180, 41, 0.14);
+    color: var(--gold);
+}
+.dl-step i { font-size: 28px; line-height: 1; }
+.dl-title { font-family: var(--font-display); font-size: 1.75rem; line-height: 1.35; font-weight: 700; color: var(--text-primary); }
+.dl-files { margin-top: var(--space-200); }
+.dl-files .file-row {
+    border: 0;
+    border-top: 1px solid var(--border-color);
+    border-radius: 0;
+    background: none;
+    padding: var(--space-200) 0;
+}
+.dl-files .file-row:last-child { padding-bottom: 0; }
+.dl-files .file-name { font-size: 1.0625rem; line-height: 26px; overflow-wrap: anywhere; }
+.dl-files .file-sub { font-size: 0.875rem; line-height: 22px; color: var(--text-secondary); }
+.dl-tag {
+    display: inline-block;
+    margin-left: var(--space-50);
+    padding: 0 var(--space-75);
+    border-radius: var(--radius-full);
+    background: var(--gold);
+    color: #1a1204;
+    font-size: 0.75rem;
+    line-height: 20px;
+    vertical-align: 2px;
+}
+.dl-warn {
+    display: flex;
+    align-items: center;
+    gap: var(--space-100);
+    margin-top: var(--space-200);
+    padding: var(--space-100) var(--space-200);
+    border-radius: var(--radius-xl);
+    background: rgba(239, 68, 68, 0.16);
+    color: var(--red-light);
+}
+.dl-warn i { font-size: 22px; line-height: 1; flex-shrink: 0; }
+@media (max-width: 560px) {
+    .page-section:has(.dl-group) { padding-top: var(--space-900); }
+    .dl-group { padding: var(--space-200); }
+    .dl-files .btn, .dl-how { width: 100%; }
+}
+
+/* ===== วิธีติดตั้ง: ข้อความซ้าย ภาพขวา ===== */
+.how { margin-top: var(--space-700); scroll-margin-top: calc(var(--nav-h) + var(--space-300)); }
+.how-list { list-style: none; margin-top: var(--space-300); }
+.how-step {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-500);
+    padding: var(--space-400) 0;
+    border-top: 1px solid var(--border-color);
+}
+.how-text { position: relative; padding-left: 60px; }
+.how-no {
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-family: var(--font-display);
+    font-size: 2.75rem;
+    line-height: 1;
+    font-weight: 700;
+    color: var(--gold);
+}
+.how h3 { font-size: 1.25rem; line-height: 1.5; font-weight: 700; }
+.how-text ul { margin-top: var(--space-75); padding-left: 1.1rem; color: var(--text-secondary); }
+.how-text li { margin-top: var(--space-50); }
+.how-text li::marker { color: var(--gold); }
+.how b { color: var(--text-primary); font-weight: 600; }
+.how-shot { display: block; width: 100%; height: auto; border-radius: var(--radius-xl); }
+
+/* ภาพจำลองหน้าต่างโฟลเดอร์ */
+.fw { border-radius: var(--radius-xl); background: #f4f6f8; color: #1c2530; overflow: hidden; }
+.fw-path { display: flex; align-items: center; gap: var(--space-75); padding: var(--space-100) var(--space-200); background: #dde3ea; font-size: 0.875rem; font-weight: 600; }
+.fw ul { list-style: none; padding: var(--space-75); }
+.fw li { display: flex; align-items: center; gap: var(--space-100); padding: var(--space-75) var(--space-100); border-radius: var(--radius-md); font-size: 0.9375rem; line-height: 24px; overflow-wrap: anywhere; }
+.fw i { font-size: 20px; line-height: 1; flex-shrink: 0; color: #55657a; }
+.fw .is-new { background: #ffe3a1; font-weight: 600; }
+.fw .is-new + .is-new { margin-top: var(--space-50); }
+.fw .is-new i { color: #7a5200; }
+
+.how-fix { padding: var(--space-300); border-radius: var(--radius-2xl); background: var(--bg-card); }
+.how-fix ul { list-style: none; margin-top: var(--space-100); }
+.how-fix li { display: flex; align-items: flex-start; gap: var(--space-100); padding: var(--space-50) 0; color: var(--text-secondary); }
+.how-fix i { margin-top: 4px; font-size: 20px; line-height: 1; flex-shrink: 0; color: var(--green); }
+@media (max-width: 760px) {
+    .how-step { grid-template-columns: minmax(0, 1fr); gap: var(--space-200); padding: var(--space-300) 0; }
+    .how-text { padding-left: 48px; }
+    .how-no { font-size: 2.25rem; }
 }

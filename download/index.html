@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
     <link rel="stylesheet" href="../assets/css/base.css?v=ca092192">
     <script src="../assets/js/i18n.js?v=22cbfaa5"></script>
-    <link rel="stylesheet" href="../assets/css/landing.css?v=a850275e">
+    <link rel="stylesheet" href="../assets/css/landing.css?v=c60f8aad">
 </head>
 <body>
 
@@ -67,71 +67,168 @@
 
 <main id="main">
 
-<section class="page-section" style="padding-top: var(--space-900);">
+<section class="page-section">
     <div class="container">
-        <span class="eyebrow">Download</span>
-        <h1 class="hero-title" style="font-size: 3rem;" data-en="Download">ดาวน์โหลด</h1>
-        <div class="reveal" role="alert" style="margin-top: var(--space-500); display: flex; gap: 16px; align-items: flex-start; padding: 20px 22px; border: 2px solid var(--red); border-radius: var(--radius-xl); background: rgba(239, 68, 68, 0.14); box-shadow: 0 0 24px rgba(239, 68, 68, 0.25);">
-            <i class="ph ph-warning" aria-hidden="true" style="font-size: 2.2rem; color: var(--red); flex-shrink: 0;"></i>
-            <div>
-                <div style="font-size: 1.25rem; font-weight: 700; color: var(--red-light);" data-en="Delete the old map every time before downloading a new one">ลบแมพเวอร์ชันเก่าก่อนทุกครั้ง ก่อนโหลดแมพใหม่</div>
-                <p style="margin: 6px 0 0;" data-en="Before downloading, delete the old &lt;b&gt;LegionTD NewEdition&lt;/b&gt; map file from your Warcraft III Maps folder. Keep only the newest version.">ก่อนโหลด ให้ลบไฟล์แมพ <b>LegionTD NewEdition</b> ตัวเก่าออกจากโฟลเดอร์ Maps ของ Warcraft III ให้เหลือแค่เวอร์ชันล่าสุดตัวเดียว</p>
-            </div>
-        </div>
-        <h2 class="section-heading" id="ltd30" style="margin-top: var(--space-600); scroll-margin-top: 6rem;">LTD 3.0</h2>
-        <p class="section-lede" data-en="A separate version from 2.9. Install &lt;b&gt;LtdNative.mix&lt;/b&gt; first: every player in the room needs it">เวอร์ชันแยกจากสาย 2.9 ต้องลง <b>LtdNative.mix</b> ก่อนเล่น ทุกคนในห้องต้องมี</p>
-        <div class="file-list" style="margin-top: var(--space-500);">
-            <div class="file-row reveal">
-                <div class="contact-mark mail"><i class="ph ph-file-archive" aria-hidden="true"></i></div>
-                <div class="file-meta">
-                    <div class="file-name">LegionTD_NewEdition_3_0.w3x</div>
-                    <div class="file-sub" data-en="1 January 2027 · <a href=&quot;../patch-notes/3.0/&quot;>What changed</a>">1 มกราคม 2570 · <a href="../patch-notes/3.0/">ดูสิ่งที่เปลี่ยน</a></div>
-                </div>
-                <a class="btn btn-primary" href="https://drive.google.com/file/d/1p1EP6fs6Su3-KDZ072Tk6hfMMv8SQ2IS/view?usp=sharing" target="_blank" rel="noopener" data-en="<i class=&quot;ph ph-download-simple&quot; aria-hidden=&quot;true&quot;></i> Download">
-                    <i class="ph ph-download-simple" aria-hidden="true"></i>
-                    ดาวน์โหลด
-                </a>
-            </div>
+        <h1 class="hero-title" data-en="Download">ดาวน์โหลด</h1>
 
-            <div class="file-row reveal">
-                <div class="contact-mark mail"><i class="ph ph-puzzle-piece" aria-hidden="true"></i></div>
-                <div class="file-meta">
-                    <div class="file-name">LtdNative.mix</div>
-                    <div class="file-sub" data-en="Needed for 3.0 · put it in the same folder as the game (Warcraft III 1.28.5)">ต้องใส่ก่อนเล่น 3.0 · ใส่ในโฟลเดอร์เดียวกับเกม (Warcraft III 1.28.5)</div>
-                </div>
-                <a class="btn btn-primary" href="https://drive.google.com/file/d/1BpdW8lyY54RU4nuWntjsJ_OsErB6-Cjf/view?usp=sharing" target="_blank" rel="noopener" data-en="<i class=&quot;ph ph-download-simple&quot; aria-hidden=&quot;true&quot;></i> Download">
-                    <i class="ph ph-download-simple" aria-hidden="true"></i>
-                    ดาวน์โหลด
-                </a>
-            </div>
+        <div class="dl-remind">
+            <i class="ph ph-warning-circle" aria-hidden="true"></i>
+            <span>
+                <strong data-en="Don't forget the .mix files">อย่าลืมโหลด .mix ด้วย</strong>
+                <span data-en="The map alone is not enough. Everyone in the room needs the .mix files to play">มีแค่แมพอย่างเดียวเล่นไม่ได้ ทุกคนในห้องต้องลง .mix ก่อน</span>
+            </span>
+            <a class="dl-how" href="#how" data-en="How to install">ดูวิธีติดตั้ง</a>
         </div>
 
-        <h2 class="section-heading" id="ltd29" style="margin-top: var(--space-800); scroll-margin-top: 6rem;">LTD 2.9</h2>
-        <div class="file-list" style="margin-top: var(--space-500);">
-            <div class="file-row reveal">
-                <div class="contact-mark mail"><i class="ph ph-file-archive" aria-hidden="true"></i></div>
-                <div class="file-meta">
-                    <div class="file-name">LegionTD NewEdition 2.9f.w3x</div>
-                    <div class="file-sub" data-en="Current version · 3 December 2026 · <a href=&quot;../patch-notes/2.9f/&quot;>What changed</a>">เวอร์ชันปัจจุบัน · 3 ธันวาคม 2569 · <a href="../patch-notes/2.9f/">ดูสิ่งที่เปลี่ยน</a></div>
+        <section class="dl-group" id="mix" aria-labelledby="mix-title">
+            <div class="dl-head">
+                <span class="dl-step" aria-hidden="true"><i class="ph ph-puzzle-piece"></i></span>
+                <div>
+                    <h2 class="dl-title" id="mix-title">Mix</h2>
+                    <p data-en="Put them in the same folder as the game. Install once">ใส่ในโฟลเดอร์เดียวกับเกม ลงครั้งเดียว</p>
                 </div>
-                <a class="btn btn-primary" href="https://drive.google.com/file/d/1FnCmBjLzcIv5-KtuBru0EPrdfpcjGUyL/view?usp=sharing" target="_blank" rel="noopener" data-en="<i class=&quot;ph ph-download-simple&quot; aria-hidden=&quot;true&quot;></i> Download">
-                    <i class="ph ph-download-simple" aria-hidden="true"></i>
-                    ดาวน์โหลด
-                </a>
             </div>
+            <div class="dl-files">
+                <div class="file-row">
+                    <div class="contact-mark mail"><i class="ph ph-shield-check" aria-hidden="true"></i></div>
+                    <div class="file-meta">
+                        <div class="file-name">Mix Bypass</div>
+                        <div class="file-sub" data-en="Lets the game open large maps · needed for every map">ทำให้เกมเปิดแมพขนาดใหญ่ได้ · ใช้กับทุกแมพ</div>
+                    </div>
+                    <a class="btn btn-primary" href="https://drive.google.com/file/d/1dFeJJYtwiFTc7BaGNtNj4lWmp5G3DChn/view?usp=sharing" target="_blank" rel="noopener" data-en="<i class=&quot;ph ph-download-simple&quot; aria-hidden=&quot;true&quot;></i> Download">
+                        <i class="ph ph-download-simple" aria-hidden="true"></i>
+                        ดาวน์โหลด
+                    </a>
+                </div>
+                <div class="file-row">
+                    <div class="contact-mark mail"><i class="ph ph-puzzle-piece" aria-hidden="true"></i></div>
+                    <div class="file-meta">
+                        <div class="file-name">LtdNative.mix</div>
+                        <div class="file-sub" data-en="The new screen in 3.0 · for Warcraft III 1.28.5">หน้าจอใหม่ของ 3.0 · ใช้กับ Warcraft III 1.28.5</div>
+                    </div>
+                    <a class="btn btn-primary" href="https://drive.google.com/file/d/1BpdW8lyY54RU4nuWntjsJ_OsErB6-Cjf/view?usp=sharing" target="_blank" rel="noopener" data-en="<i class=&quot;ph ph-download-simple&quot; aria-hidden=&quot;true&quot;></i> Download">
+                        <i class="ph ph-download-simple" aria-hidden="true"></i>
+                        ดาวน์โหลด
+                    </a>
+                </div>
+            </div>
+        </section>
 
-            <div class="file-row reveal">
-                <div class="contact-mark mail"><i class="ph ph-shield-check" aria-hidden="true"></i></div>
-                <div class="file-meta">
-                    <div class="file-name">Bypass</div>
-                    <div class="file-sub" data-en="Put it in the same folder as the game">ใส่ไว้ในโฟลเดอร์เดียวกับเกม</div>
+        <section class="dl-group" id="map" aria-labelledby="map-title">
+            <div class="dl-head">
+                <span class="dl-step" aria-hidden="true"><i class="ph ph-map-trifold"></i></span>
+                <div>
+                    <h2 class="dl-title" id="map-title" data-en="Map">แมพ</h2>
+                    <p data-en="Put it in the Warcraft III Maps folder">ใส่ในโฟลเดอร์ Maps ของ Warcraft III</p>
                 </div>
-                <a class="btn btn-primary" href="https://drive.google.com/file/d/1dFeJJYtwiFTc7BaGNtNj4lWmp5G3DChn/view?usp=sharing" target="_blank" rel="noopener" data-en="<i class=&quot;ph ph-download-simple&quot; aria-hidden=&quot;true&quot;></i> Download">
-                    <i class="ph ph-download-simple" aria-hidden="true"></i>
-                    ดาวน์โหลด
-                </a>
             </div>
-        </div>
+            <p class="dl-warn"><i class="ph ph-trash" aria-hidden="true"></i><span data-en="&lt;b&gt;Delete the old map every time&lt;/b&gt; before adding the new one"><b>ลบแมพเก่าก่อนทุกครั้ง</b> แล้วค่อยใส่แมพใหม่</span></p>
+            <div class="dl-files">
+                <div class="file-row">
+                    <div class="contact-mark mail"><i class="ph ph-map-trifold" aria-hidden="true"></i></div>
+                    <div class="file-meta">
+                        <div class="file-name">LegionTD_NewEdition_3_0.w3x <span class="dl-tag" data-en="Latest">ล่าสุด</span></div>
+                        <div class="file-sub" data-en="1 January 2027 · needs both .mix files · &lt;a href=&quot;../patch-notes/3.0/&quot;&gt;What changed&lt;/a&gt;">1 มกราคม 2570 · ต้องมี .mix ทั้งสองไฟล์ · <a href="../patch-notes/3.0/">ดูสิ่งที่เปลี่ยน</a></div>
+                    </div>
+                    <a class="btn btn-primary" href="https://drive.google.com/file/d/1p1EP6fs6Su3-KDZ072Tk6hfMMv8SQ2IS/view?usp=sharing" target="_blank" rel="noopener" data-en="<i class=&quot;ph ph-download-simple&quot; aria-hidden=&quot;true&quot;></i> Download">
+                        <i class="ph ph-download-simple" aria-hidden="true"></i>
+                        ดาวน์โหลด
+                    </a>
+                </div>
+                <div class="file-row">
+                    <div class="contact-mark mail"><i class="ph ph-map-trifold" aria-hidden="true"></i></div>
+                    <div class="file-meta">
+                        <div class="file-name">LegionTD NewEdition 2.9f.w3x</div>
+                        <div class="file-sub" data-en="3 December 2026 · needs only Mix Bypass · &lt;a href=&quot;../patch-notes/2.9f/&quot;&gt;What changed&lt;/a&gt;">3 ธันวาคม 2569 · ใช้แค่ Mix Bypass · <a href="../patch-notes/2.9f/">ดูสิ่งที่เปลี่ยน</a></div>
+                    </div>
+                    <a class="btn btn-primary" href="https://drive.google.com/file/d/1FnCmBjLzcIv5-KtuBru0EPrdfpcjGUyL/view?usp=sharing" target="_blank" rel="noopener" data-en="<i class=&quot;ph ph-download-simple&quot; aria-hidden=&quot;true&quot;></i> Download">
+                        <i class="ph ph-download-simple" aria-hidden="true"></i>
+                        ดาวน์โหลด
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="how" id="how" aria-labelledby="how-title">
+            <h2 class="section-heading" id="how-title" data-en="How to install 3.0">วิธีติดตั้ง 3.0</h2>
+            <ol class="how-list">
+            <li class="how-step">
+                <div class="how-text">
+                    <span class="how-no" aria-hidden="true">1</span>
+                    <h3 data-en="Download all 3 files">โหลดให้ครบ 3 ไฟล์</h3>
+                    <ul>
+                        <li data-en="Download &lt;b&gt;Mix Bypass&lt;/b&gt;, &lt;b&gt;LtdNative.mix&lt;/b&gt; and the &lt;b&gt;3.0 map&lt;/b&gt; above">กดดาวน์โหลด <b>Mix Bypass</b>, <b>LtdNative.mix</b> และ <b>แมพ 3.0</b> ด้านบน</li>
+                        <li data-en="If Google Drive warns about a large file, press &lt;b&gt;Download anyway&lt;/b&gt;">ถ้า Google Drive ขึ้นเตือนว่าไฟล์ใหญ่ ให้กด <b>ดาวน์โหลดต่อไป</b></li>
+                    </ul>
+                </div>
+                <div class="fw">
+                    <div class="fw-path"><i class="ph ph-folder-open" aria-hidden="true"></i>Downloads</div>
+                    <ul>
+                        <li class="is-new"><i class="ph ph-puzzle-piece" aria-hidden="true"></i>WarcraftIII_bsl124_and_above.mix</li>
+                        <li class="is-new"><i class="ph ph-puzzle-piece" aria-hidden="true"></i>LtdNative.mix</li>
+                        <li class="is-new"><i class="ph ph-map-trifold" aria-hidden="true"></i>LegionTD_NewEdition_3_0.w3x</li>
+                    </ul>
+                </div>
+            </li>
+            <li class="how-step">
+                <div class="how-text">
+                    <span class="how-no" aria-hidden="true">2</span>
+                    <h3 data-en="Put both .mix files in the game folder">วาง .mix สองไฟล์ในโฟลเดอร์เกม</h3>
+                    <ul>
+                        <li data-en="&lt;b&gt;Close the game first&lt;/b&gt;"><b>ปิดเกมก่อน</b></li>
+                        <li data-en="Open the folder that has &lt;b&gt;War3.exe&lt;/b&gt; and put them next to it">เปิดโฟลเดอร์ที่มีไฟล์ <b>War3.exe</b> แล้ววางไว้ข้างกัน</li>
+                        <li data-en="Cannot find it? Right-click the game icon and choose &lt;b&gt;Open file location&lt;/b&gt;">หาโฟลเดอร์ไม่เจอ: คลิกขวาที่ไอคอนเกม เลือก <b>เปิดตำแหน่งไฟล์</b></li>
+                    </ul>
+                </div>
+                <div class="fw">
+                    <div class="fw-path"><i class="ph ph-folder-open" aria-hidden="true"></i>Warcraft III</div>
+                    <ul>
+                        <li><i class="ph ph-app-window" aria-hidden="true"></i>War3.exe</li>
+                        <li><i class="ph ph-gear" aria-hidden="true"></i>Game.dll</li>
+                        <li class="is-new"><i class="ph ph-puzzle-piece" aria-hidden="true"></i>WarcraftIII_bsl124_and_above.mix</li>
+                        <li class="is-new"><i class="ph ph-puzzle-piece" aria-hidden="true"></i>LtdNative.mix</li>
+                    </ul>
+                </div>
+            </li>
+            <li class="how-step">
+                <div class="how-text">
+                    <span class="how-no" aria-hidden="true">3</span>
+                    <h3 data-en="Put the map in the Maps folder">วางแมพในโฟลเดอร์ Maps</h3>
+                    <ul>
+                        <li data-en="Open &lt;b&gt;Documents › Warcraft III › Maps&lt;/b&gt;">เปิด <b>เอกสาร (Documents) › Warcraft III › Maps</b></li>
+                        <li data-en="Delete the old LegionTD map, then add the new one">ลบแมพ LegionTD ตัวเก่าออก แล้ววางตัวใหม่</li>
+                    </ul>
+                </div>
+                <div class="fw">
+                    <div class="fw-path"><i class="ph ph-folder-open" aria-hidden="true"></i>Documents › Warcraft III › Maps</div>
+                    <ul>
+                        <li><i class="ph ph-folder" aria-hidden="true"></i>Download</li>
+                        <li class="is-new"><i class="ph ph-map-trifold" aria-hidden="true"></i>LegionTD_NewEdition_3_0.w3x</li>
+                    </ul>
+                </div>
+            </li>
+            <li class="how-step">
+                <div class="how-text">
+                    <span class="how-no" aria-hidden="true">4</span>
+                    <h3 data-en="Start the game and pick the map">เปิดเกม แล้วเลือกแมพ</h3>
+                    <ul>
+                        <li data-en="It must be Warcraft III &lt;b&gt;1.28.5&lt;/b&gt;">ต้องเป็น Warcraft III <b>1.28.5</b></li>
+                        <li data-en="If you see the mode screen in the picture, &lt;b&gt;everything is installed&lt;/b&gt;">เข้าแมพแล้วเห็นหน้าเลือกโหมดแบบในรูป คือ<b>ลงครบแล้ว</b></li>
+                    </ul>
+                </div>
+                <img class="how-shot" src="../assets/img/guide/mode-select.webp" width="1000" height="748" loading="lazy" alt="หน้าเลือกโหมดของแมพ 3.0 ในเกม" data-en-alt="The mode screen of the 3.0 map in the game">
+            </li>
+            </ol>
+            <div class="how-fix">
+                <h3 data-en="Cannot play? Check these">เข้าเล่นไม่ได้ เช็คตามนี้</h3>
+                <ul>
+                    <li><i class="ph ph-check-circle" aria-hidden="true"></i><span data-en="Both .mix files are next to &lt;b&gt;War3.exe&lt;/b&gt;">.mix อยู่ข้าง <b>War3.exe</b> ครบทั้งสองไฟล์</span></li>
+                    <li><i class="ph ph-check-circle" aria-hidden="true"></i><span data-en="No copies such as &lt;b&gt;LtdNative (1).mix&lt;/b&gt;. Keep only one">ไม่มี .mix ซ้ำ เช่น <b>LtdNative (1).mix</b> ให้เหลือไฟล์เดียว</span></li>
+                    <li><i class="ph ph-check-circle" aria-hidden="true"></i><span data-en="The game is &lt;b&gt;1.28.5&lt;/b&gt;: right-click War3.exe › Properties › Details">เกมเป็นรุ่น <b>1.28.5</b>: คลิกขวา War3.exe › Properties › Details</span></li>
+                    <li><i class="ph ph-check-circle" aria-hidden="true"></i><span data-en="Restart the game after adding the .mix files">ปิดเกมแล้วเปิดใหม่ หลังวาง .mix</span></li>
+                </ul>
+            </div>
+        </section>
     </div>
 </section>
 
