@@ -215,7 +215,7 @@
     });
 
     /* ── โหลดข้อมูล ── */
-    fetch(window.LTD_PATCH === '2.9f' ? '../assets/data/units-29f.json?v=f272a884' : '../assets/data/units-29g.json?v=bd14e26f')
+    fetch({ '2.9f': '../assets/data/units-29f.json?v=f272a884', '3.0': '../assets/data/units-30.json?v=0a1a7c0e' }[window.LTD_PATCH] || '../assets/data/units-29g.json?v=bd14e26f')
         .then((r) => {
             if (!r.ok) throw new Error(t('โหลดข้อมูลไม่สำเร็จ ', 'Load failed ') + r.status);
             return r.json();

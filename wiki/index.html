@@ -100,7 +100,7 @@
 /* เลือกแพตช์ของข้อมูลวิกิ: ?patch=2.8 หรือที่จำไว้ (ค่าเริ่มต้น = แพตช์ที่ปล่อยแล้ว)
    ค่าที่จำไว้ผูกกับแพตช์ปัจจุบัน (คีย์มีเลขแพตช์) ปล่อยแพตช์ใหม่แล้วทุกคนเริ่มที่แพตช์ใหม่ ไม่ค้างแพตช์เก่า */
 (function () {
-    var CUR = '2.9g', ok = { '2.9g': 1, '2.9f': 1 }, p = null;
+    var CUR = '2.9g', ok = { '2.9g': 1, '2.9f': 1, '3.0': 1 }, p = null;
     window.LTD_PATCH_KEY = 'ltd-wiki-patch:' + CUR;
     try { p = new URLSearchParams(location.search).get('patch'); } catch (e) {}
     if (!ok[p]) { try { p = localStorage.getItem(window.LTD_PATCH_KEY); } catch (e) {} }
@@ -119,6 +119,7 @@
         <ul class="pp-menu" id="pp-menu" role="listbox" hidden>
             <li role="option" class="pp-opt" data-patch="2.9g"><span class="pp-opt-name">2.9g</span><span class="pp-opt-sub" data-en="Current release">แพตช์ปัจจุบัน</span></li>
             <li role="option" class="pp-opt" data-patch="2.9f"><span class="pp-opt-name">2.9f</span><span class="pp-opt-sub" data-en="Previous release">แพตช์ก่อนหน้า</span></li>
+            <li role="option" class="pp-opt" data-patch="3.0"><span class="pp-opt-name">3.0</span><span class="pp-opt-sub" data-en="Separate from 2.9">แยกจากสาย 2.9</span></li>
         </ul>
     </div>
 </div>
@@ -154,7 +155,7 @@
 -->
 <section class="section" id="map" aria-labelledby="map-title">
     <h2 class="section-heading" id="map-title" data-en="Map">แผนที่</h2>
-    <p class="section-lede" data-en="Map layout for version 2.9g: two lanes, with the King's base in the middle">ผังแผนที่ของเวอร์ชัน <span data-game-version>2.8</span> เลนสองข้าง ฐาน King อยู่กลาง</p>
+    <p class="section-lede" data-en="Map layout: two lanes, with the King's base in the middle">ผังแผนที่ของเวอร์ชัน <span data-game-version>2.8</span> เลนสองข้าง ฐาน King อยู่กลาง</p>
     <figure class="map-card reveal">
         <img src="../assets/img/map-preview.jpg?v=5c470d2c"
              alt="ผังแผนที่ Legion TD NewEdition มองจากด้านบน เห็นเลนสองข้างและฐาน King กลางแผนที่"
@@ -305,7 +306,7 @@
                 </table>
     </div>
 </template>
-<script>/* ตารางมานา: 2.9g ใช้ส่วน #mana เดิม, 2.9f ใช้ template mana-29f */
+<script>/* ตารางมานา: 2.9g กับ 3.0 ใช้ส่วน #mana เดิม, 2.9f ใช้ template mana-29f */
 if (window.LTD_PATCH === '2.9f') document.getElementById('mana').innerHTML = document.getElementById('mana-29f').innerHTML;</script>
 
 <section class="section" id="damage" aria-labelledby="damage-title" style="margin-top: var(--space-900);">
@@ -379,7 +380,7 @@ if (window.LTD_PATCH === '2.9f') document.getElementById('mana').innerHTML = doc
 
 <section class="section" id="economy" aria-labelledby="economy-title" style="margin-top: var(--space-900);">
     <h2 class="section-heading" id="economy-title" data-en="Economy">การเงิน</h2>
-    <p class="section-lede" data-en="Where gold and lumber come from, and how much you get from each source (values from patch 2.9g)">ทองและไม้ได้มาจากทางไหน และได้เท่าไหร่ (ค่าจากแพตช์ 2.9g)</p>
+    <p class="section-lede" data-en="Where gold and lumber come from, and how much you get from each source (2.9g and 3.0)">ทองและไม้ได้มาจากทางไหน และได้เท่าไหร่ (2.9g และ 3.0)</p>
     <div class="shop-grid">
         <article class="shop-card">
             <div class="shop-head">
@@ -571,8 +572,8 @@ if (window.LTD_PATCH === '2.9f') document.getElementById('mana').innerHTML = doc
 <script src="../assets/js/nav.js?v=7e7d7ae5" defer></script>
 <script src="../assets/js/reveal.js?v=19990738" defer></script>
 <script src="../assets/js/toc.js?v=16e254ea" defer></script>
-<script src="../assets/js/units.js?v=d8d7f8e2" defer></script>
-<script src="../assets/js/game.js?v=e5bf61ee" defer></script>
+<script src="../assets/js/units.js?v=017c04ec" defer></script>
+<script src="../assets/js/game.js?v=e6ddb7af" defer></script>
 
 <script src="../assets/js/tilt.js?v=e7356e05" defer></script>
 <script type="module" src="../assets/js/scene3d.js?v=bb5a3885"></script>

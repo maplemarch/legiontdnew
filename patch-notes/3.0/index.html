@@ -1,0 +1,2259 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Patch Notes 3.0 — Legion TD NewEdition">Patch Notes 3.0 — Legion TD NewEdition</title>
+    <meta name="description" content="Legion TD NewEdition 3.0 แยกจากสาย 2.9 Random Buff Mode สกิลใหม่ 14 ตัว หน้าจอใหม่ ภาษาไทย บัพ เนิฟ และแก้บัค">
+    <link rel="canonical" href="https://ltdnew.online/patch-notes/3.0/">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Patch Notes 3.0 — Legion TD NewEdition">
+    <meta property="og:description" content="Random Buff Mode สกิลใหม่ 14 ตัว หน้าจอใหม่ และปรับบาลานซ์">
+    <meta property="og:image" content="https://ltdnew.online/assets/img/og-cover.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/img/favicon.svg?v=6537390b" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+    <link rel="stylesheet" href="../../assets/css/base.css?v=ca092192">
+    <script src="../../assets/js/i18n.js?v=22cbfaa5"></script>
+    <link rel="stylesheet" href="../../assets/css/patch-notes.css?v=bc771417">
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-en="Skip to main content">ข้ามไปเนื้อหาหลัก</a>
+
+<div class="scene3d scene3d-ambient" data-scene="ambient" data-circle="center" aria-hidden="true"></div>
+
+<!-- ===== เมนูหลัก ===== -->
+<nav class="site-nav" aria-label="เมนูหลัก" data-en-aria-label="Main menu">
+    <div class="site-nav-inner">
+        <a class="nav-brand" href="../../">
+            <span class="nav-brand-mark" aria-hidden="true"><i class="ph ph-sword"></i></span>
+            Legion TD NE
+        </a>
+        <ul class="nav-links">
+            <li><a class="nav-link" href="../../" data-en="Home">หน้าแรก</a></li>
+            <li><a class="nav-link" href="../../wiki/" data-en="Wiki">วิกิ</a></li>
+            <li><a class="nav-link" href="../" aria-current="page" data-en="Patch">แพตช์</a></li>
+            <li><a class="nav-link" href="../../download/" data-en="Download">ดาวน์โหลด</a></li>
+
+            <li><a class="nav-link" href="../../addon/" data-en="Add-ons">แอดออน</a></li>
+            <li><a class="nav-link" href="../../contact/" data-en="Contact">ติดต่อ</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a class="btn btn-ghost btn-sm nav-cta" href="https://wc3th.com" target="_blank" rel="noopener">
+                WC3TH
+                <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-overlay" aria-label="เปิดเมนู" data-en-aria-label="Open menu">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<div class="nav-overlay" id="nav-overlay" aria-hidden="true">
+    <ul class="nav-overlay-list">
+        <li><a href="../../" data-en="Home">หน้าแรก</a></li>
+        <li><a href="../../wiki/" data-en="Wiki">วิกิ</a></li>
+        <li><a href="../" aria-current="page" data-en="Patch">แพตช์</a></li>
+        <li><a href="../../download/" data-en="Download">ดาวน์โหลด</a></li>
+
+        <li><a href="../../addon/" data-en="Add-ons">แอดออน</a></li>
+        <li><a href="../../contact/" data-en="Contact">ติดต่อ</a></li>
+        <li><a href="https://wc3th.com" target="_blank" rel="noopener">WC3TH</a></li>
+    </ul>
+</div>
+
+<nav class="toc-nav" aria-label="สารบัญแพตช์" data-en-aria-label="Patch contents">
+    <div class="toc-nav-inner">
+        <a class="toc-back" href="../" aria-label="กลับไปหน้าแพตช์ทั้งหมด" data-en-aria-label="Back to all patches" title="แพตช์ทั้งหมด" data-en-title="All patches">
+            <i class="ph ph-arrow-left" aria-hidden="true"></i>
+            <span data-en="All patches">แพตช์ทั้งหมด</span>
+        </a>
+        <div class="toc-links">
+            <a href="#s1" class="toc-link active" data-en="🎲 New mode">🎲 โหมดใหม่</a>
+            <a href="#s2" class="toc-link" data-en="✨ New skills">✨ สกิลใหม่</a>
+            <a href="#s3" class="toc-link" data-en="⬆️ Buffs">⬆️ บัพ</a>
+            <a href="#s4" class="toc-link" data-en="⬇️ Nerfs">⬇️ เนิฟ</a>
+            <a href="#s5" class="toc-link" data-en="🔧 Adjust">🔧 ปรับ</a>
+            <a href="#s6" class="toc-link" data-en="🖥️ Screen">🖥️ หน้าจอ</a>
+            <a href="#s7" class="toc-link" data-en="👑 King">👑 King</a>
+            <a href="#s8" class="toc-link" data-en="💧 Mana">💧 มานา</a>
+            <a href="#s9" class="toc-link" data-en="📦 Sends">📦 ตัวส่ง</a>
+            <a href="#s10" class="toc-link" data-en="👾 Creeps">👾 ครีป</a>
+            <a href="#s11" class="toc-link" data-en="🐞 Bug fixes">🐞 แก้บัค</a>
+            <a href="#s12" class="toc-link" data-en="🌳 Map">🌳 แมพ</a>
+        </div>
+    </div>
+</nav>
+<main class="content-wrapper" id="main">
+
+<header class="patch-intro">
+    <h1 class="patch-intro-title">LTD Patch 3.0</h1>
+    <p class="patch-intro-meta" data-en="Legion TD NewEdition · 31 December 2026 · separate from 2.9 · old values are from 2.9f">Legion TD NewEdition · 31 ธันวาคม 2569 · แยกจากสาย 2.9 · ค่าเก่าเทียบจาก 2.9f</p>
+    <p class="patch-intro-meta" data-en="&lt;b&gt;Every player needs LtdNative.mix&lt;/b&gt; and Warcraft III 1.28.5 to join · &lt;a href=&quot;../../download/#ltd30&quot; style=&quot;color: var(--gold);&quot;&gt;Download&lt;/a&gt;"><b>ทุกคนต้องมี LtdNative.mix</b> และ Warcraft III 1.28.5 ถึงจะเข้าเล่นได้ · <a href="../../download/#ltd30" style="color: var(--gold);">ดาวน์โหลด</a></p>
+</header>
+
+<!-- ─────────── SECTION 1 ─────────── -->
+<section class="section reveal" id="s1">
+    <div class="section-header">
+        <div class="section-number">1</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="New mode">โหมดใหม่</h2>
+            <div class="section-subtitle">Random Buff Mode</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🎲</div></div>
+                <div>
+                    <div class="card-name" data-en="What is Random Buff Mode">Random Buff Mode คืออะไร</div>
+                    <div class="card-type" data-en="New mode">โหมดใหม่</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Each game starts with &lt;b&gt;1 random buff&lt;/b&gt; out of 10">เริ่มเกมมา สุ่ม<b>บัพสนาม 1 อย่าง</b> จาก 10 แบบ</li>
+                    <li data-en="&lt;b&gt;Everyone on both teams&lt;/b&gt; gets the same buff, all game"><b>ทุกคนทั้งสองทีม</b>ได้บัพเดียวกัน ทั้งเกม</li>
+                    <li data-en="The other rules are the same as &lt;b&gt;Auto CC&lt;/b&gt;">กติกาอื่นเล่นเหมือน <b>Auto CC</b></li>
+                    <li data-en="How to play: the host picks &lt;b&gt;Random Buff Mode&lt;/b&gt; on the mode screen">วิธีเล่น: Host เลือก <b>Random Buff Mode</b> ตอนเลือกโหมด</li>
+                    <li data-en="The buff is shown in the &lt;b&gt;RANDOM BUFF&lt;/b&gt; box on screen">ดูบัพที่ได้ในช่อง <b>RANDOM BUFF</b> บนหน้าจอ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🎁</div></div>
+                <div>
+                    <div class="card-name" data-en="Good buffs">บัพดี</div>
+                    <div class="card-type" data-en="6 of 10, equal odds">6 จาก 10 แบบ โอกาสเท่ากัน</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;+50 Gold&lt;/b&gt;: 50 more starting gold"><b>+50 Gold</b>: ทองเริ่มต้นเพิ่ม 50</li>
+                    <li data-en="&lt;b&gt;+200 Lumber&lt;/b&gt;: 200 lumber after wave 5"><b>+200 Lumber</b>: ได้ไม้ 200 หลังจบเวฟ 5</li>
+                    <li data-en="&lt;b&gt;3 Skill King&lt;/b&gt;: Kings get all 3 abilities at wave 5"><b>3 Skill King</b>: King ได้ครบ 3 สกิลตอนเวฟ 5</li>
+                    <li data-en="&lt;b&gt;All Sends&lt;/b&gt;: from wave 2 every house sells every send, only stock limits you"><b>All Sends</b>: ตั้งแต่เวฟ 2 ส่งได้ทุกตัวจากทุกบ้าน รอแค่ stock</li>
+                    <li data-en="&lt;b&gt;+1 Wisp Lumber&lt;/b&gt;: wisps bring 1 more lumber per trip"><b>+1 Wisp Lumber</b>: Wisp ได้ไม้เพิ่ม 1 ต่อรอบ</li>
+                    <li data-en="&lt;b&gt;Map Revealed&lt;/b&gt;: no fog, both teams are visible"><b>Map Revealed</b>: เปิดหมอก เห็นทั้งสองทีม</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>💀</div></div>
+                <div>
+                    <div class="card-name" data-en="Bad buffs">บัพเสีย</div>
+                    <div class="card-type" data-en="4 of 10, equal odds">4 จาก 10 แบบ โอกาสเท่ากัน</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;-50 Gold&lt;/b&gt;: 50 less starting gold"><b>-50 Gold</b>: ทองเริ่มต้นลด 50</li>
+                    <li data-en="&lt;b&gt;+CC&lt;/b&gt;: one random wave (1-19) has 2 Champions"><b>+CC</b>: สุ่มเวฟ 1-19 หนึ่งเวฟ ออก Champion 2 ตัว</li>
+                    <li data-en="&lt;b&gt;None Skill King&lt;/b&gt;: Kings get no ability at wave 5"><b>None Skill King</b>: King ไม่ได้สกิลตอนเวฟ 5</li>
+                    <li data-en="&lt;b&gt;Closed Map&lt;/b&gt;: you only see your own lane and your King, not your teammates"><b>Closed Map</b>: เห็นแค่เลนตัวเองกับ King ไม่เห็นเพื่อน</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🖼️</div></div>
+                <div>
+                    <div class="card-name" data-en="Mode screen">หน้าเลือกโหมด</div>
+                    <div class="card-type" data-en="New look">หน้าตาใหม่</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Every mode has a picture and a description">มีรูปและคำอธิบายของแต่ละโหมด</li>
+                    <li data-en="If the host does not pick in time, &lt;b&gt;CC Mode starts by itself&lt;/b&gt;">Host ไม่เลือกจนหมดเวลา <b>เริ่ม CC Mode เอง</b></li>
+                    <li data-en="New &lt;b&gt;Test Mode (Random Buff)&lt;/b&gt;: type &lt;b&gt;-buff&lt;/b&gt; and a number to change the buff">มีโหมดทดสอบ <b>Test Mode (Random Buff)</b> พิมพ์ <b>-buff</b> ตามด้วยเลข เพื่อเปลี่ยนบัพ</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 2 ─────────── -->
+<section class="section reveal" id="s2">
+    <div class="section-header">
+        <div class="section-number">2</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="New skills">สกิลใหม่</h2>
+            <div class="section-subtitle">New Skills</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🌋</div></div>
+                <div>
+                    <div class="card-name">Broken Juggernaut</div>
+                    <div class="card-type">Molten Core Burn</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Every hit sets the enemy &lt;b&gt;on fire for 3 seconds&lt;/b&gt;">ทุกครั้งที่ตีโดน ศัตรู<b>ติดไฟ 3 วิ</b></li>
+                    <li data-en="Damage per second: &lt;b&gt;0.7% of max HP + 25&lt;/b&gt;">ดาเมจต่อวิ: <b>0.7% เลือดสูงสุด + 25</b></li>
+                    <li data-en="Up to &lt;b&gt;110 per second&lt;/b&gt; · bosses up to &lt;b&gt;70 per second&lt;/b&gt;">ไม่เกิน <b>110 ต่อวิ</b> · บอสไม่เกิน <b>70 ต่อวิ</b></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1750&lt;/span&gt; → &lt;b&gt;2000&lt;/b&gt;">เลือด: <span class="old-val">1750</span> → <b>2000</b></li>
+                    <li data-en="Attack range: &lt;span class=&quot;old-val&quot;&gt;350&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;400&lt;/b&gt;&lt;/span&gt;">ระยะโจมตี: <span class="old-val">350</span> <span class="arrow">→</span> <span class="new-val-up"><b>400</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🔥</div></div>
+                <div>
+                    <div class="card-name">Juggernaut</div>
+                    <div class="card-type">Molten Core Burn</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Every hit sets the enemy &lt;b&gt;on fire for 3 seconds&lt;/b&gt;">ทุกครั้งที่ตีโดน ศัตรู<b>ติดไฟ 3 วิ</b></li>
+                    <li data-en="Damage per second: &lt;b&gt;1% of max HP + 40&lt;/b&gt;">ดาเมจต่อวิ: <b>1% เลือดสูงสุด + 40</b></li>
+                    <li data-en="Up to &lt;b&gt;160 per second&lt;/b&gt; · bosses up to &lt;b&gt;100 per second&lt;/b&gt;">ไม่เกิน <b>160 ต่อวิ</b> · บอสไม่เกิน <b>100 ต่อวิ</b></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;2300&lt;/span&gt; → &lt;b&gt;2550&lt;/b&gt;">เลือด: <span class="old-val">2300</span> → <b>2550</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>⚓</div></div>
+                <div>
+                    <div class="card-name">Admiral (Tier 6)</div>
+                    <div class="card-type">Fleet Aegis</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Protects the &lt;b&gt;4 lowest-HP allies&lt;/b&gt; within 700">ช่วยเพื่อน <b>4 ตัวที่เลือดน้อยสุด</b> ในระยะ 700</li>
+                    <li data-en="Heals &lt;b&gt;180&lt;/b&gt; and gives &lt;b&gt;+6 armor&lt;/b&gt; for 3.5 seconds">ฮีล <b>180</b> และเกราะ <b>+6</b> นาน 3.5 วิ</li>
+                    <li data-en="Mana 30 · cooldown 8 s">มานา 30 · คูลดาวน์ 8 วิ</li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;4000&lt;/span&gt; → &lt;b&gt;4200&lt;/b&gt;">เลือด: <span class="old-val">4000</span> → <b>4200</b></li>
+                    <li data-en="Armor: &lt;span class=&quot;old-val&quot;&gt;3&lt;/span&gt; → &lt;b&gt;5&lt;/b&gt;">เกราะ: <span class="old-val">3</span> → <b>5</b></li>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;1.3&lt;/span&gt; → &lt;b&gt;1.15&lt;/b&gt;">ความเร็วโจมตี: <span class="old-val">1.3</span> → <b>1.15</b></li>
+                    <li data-en="Sea power splash damage: &lt;span class=&quot;old-val&quot;&gt;7.5%&lt;/span&gt; → &lt;b&gt;10%&lt;/b&gt;">Sea power ดาเมจกระจาย: <span class="old-val">7.5%</span> → <b>10%</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🚢</div></div>
+                <div>
+                    <div class="card-name">Battleship</div>
+                    <div class="card-type">Broadside Salvo · Air Fleet</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Triggers every &lt;b&gt;6 attacks&lt;/b&gt;">ออกทุก <b>6 ครั้งที่ตี</b></li>
+                    <li data-en="Hits up to &lt;b&gt;3 enemies&lt;/b&gt; within 500 for &lt;b&gt;160&lt;/b&gt; magic damage each">ยิงศัตรูสูงสุด <b>3 ตัว</b> ในระยะ 500 ตัวละ <b>160</b> ดาเมจเวท</li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;2550&lt;/span&gt; → &lt;b&gt;2850&lt;/b&gt;">เลือด: <span class="old-val">2550</span> → <b>2850</b></li>
+                    <li data-en="Attack range: &lt;span class=&quot;old-val&quot;&gt;350&lt;/span&gt; → &lt;b&gt;400&lt;/b&gt;">ระยะโจมตี: <span class="old-val">350</span> → <b>400</b></li>
+                    <li data-en="Air Fleet cooldown: &lt;span class=&quot;old-val&quot;&gt;37.5 s&lt;/span&gt; → &lt;b&gt;50 s&lt;/b&gt;">Air Fleet คูลดาวน์: <span class="old-val">37.5 วิ</span> → <b>50 วิ</b></li>
+                    <li data-en="Drone HP: &lt;span class=&quot;old-val&quot;&gt;150&lt;/span&gt; → &lt;b&gt;180&lt;/b&gt;">เลือดโดรน: <span class="old-val">150</span> → <b>180</b></li>
+                    <li data-en="Drone damage: &lt;span class=&quot;old-val&quot;&gt;50&lt;/span&gt; → &lt;b&gt;52&lt;/b&gt;">ดาเมจโดรน: <span class="old-val">50</span> → <b>52</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>💎</div></div>
+                <div>
+                    <div class="card-name">Crystal Frozen</div>
+                    <div class="card-type">Frost Shatter · Frost Nova</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Enemies hit by Frost Nova become &lt;b&gt;Brittle for 4 seconds&lt;/b&gt;">ตัวที่โดน Frost Nova จะ<b>เปราะ 4 วิ</b></li>
+                    <li data-en="If they die while Brittle they &lt;b&gt;explode in 250 range&lt;/b&gt; for &lt;b&gt;4% of their max HP&lt;/b&gt;">ถ้าตายตอนเปราะ <b>ระเบิดรอบตัว 250</b> ดาเมจ <b>4% ของเลือดสูงสุด</b></li>
+                    <li data-en="Explosion damage up to &lt;b&gt;350&lt;/b&gt; · &lt;b&gt;200&lt;/b&gt; against bosses">ดาเมจระเบิดไม่เกิน <b>350</b> · บอสไม่เกิน <b>200</b></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1650&lt;/span&gt; → &lt;b&gt;2000&lt;/b&gt;">เลือด: <span class="old-val">1650</span> → <b>2000</b></li>
+                    <li data-en="Frost Nova cooldown: &lt;span class=&quot;old-val&quot;&gt;7 s&lt;/span&gt; → &lt;b&gt;7.5 s&lt;/b&gt;">Frost Nova คูลดาวน์: <span class="old-val">7 วิ</span> → <b>7.5 วิ</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>👻</div></div>
+                <div>
+                    <div class="card-name">Meridian</div>
+                    <div class="card-type">Soul Siphon & Decay</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Triggers every &lt;b&gt;7 attacks&lt;/b&gt;">ออกทุก <b>7 ครั้งที่ตี</b></li>
+                    <li data-en="Enemies within 350: &lt;b&gt;-2 armor&lt;/b&gt; and &lt;b&gt;65 damage per second&lt;/b&gt; for 4 seconds">ศัตรูในระยะ 350: เกราะ <b>-2</b> และโดน <b>65 ต่อวิ</b> นาน 4 วิ</li>
+                    <li data-en="Heals the lowest-HP ally within 700 for &lt;b&gt;260&lt;/b&gt;">ฮีลเพื่อนที่เลือดน้อยสุดในระยะ 700 <b>260</b></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1360&lt;/span&gt; → &lt;b&gt;1600&lt;/b&gt;">เลือด: <span class="old-val">1360</span> → <b>1600</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🦅</div></div>
+                <div>
+                    <div class="card-name">Royal Griffin</div>
+                    <div class="card-type">Gale Piercer</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Triggers every &lt;b&gt;8 attacks&lt;/b&gt;">ออกทุก <b>8 ครั้งที่ตี</b></li>
+                    <li data-en="Pierces a 650-long line for &lt;b&gt;180&lt;/b&gt; magic damage">ยิงทะลุเป็นเส้นยาว 650 ดาเมจเวท <b>180</b></li>
+                    <li data-en="Enemies attack &lt;b&gt;15%&lt;/b&gt; slower for 2.5 seconds">ศัตรูตีช้าลง <b>15%</b> นาน 2.5 วิ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🐑</div></div>
+                <div>
+                    <div class="card-name">Flying Sheep</div>
+                    <div class="card-type">Static Wool Surge</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Triggers every &lt;b&gt;8 attacks&lt;/b&gt;">ออกทุก <b>8 ครั้งที่ตี</b></li>
+                    <li data-en="Lightning jumps to &lt;b&gt;4 enemies&lt;/b&gt; for &lt;b&gt;190&lt;/b&gt; magic damage each">สายฟ้าชิ่ง <b>4 ตัว</b> ตัวละ <b>190</b> ดาเมจเวท</li>
+                    <li data-en="Stuns for &lt;b&gt;0.4 s&lt;/b&gt; · bosses 0.2 s">สตัน <b>0.4 วิ</b> · บอส 0.2 วิ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🔮</div></div>
+                <div>
+                    <div class="card-name">Eredar Warlock</div>
+                    <div class="card-type">Chaos Mark · Bash · Energy Shield</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Every &lt;b&gt;8 stacks&lt;/b&gt; explode in 220 range for &lt;b&gt;240&lt;/b&gt; magic damage">ตีสะสม <b>8 ครั้ง</b> ระเบิดรอบตัว 220 ดาเมจเวท <b>240</b></li>
+                    <li data-en="Bash chance: &lt;span class=&quot;old-val&quot;&gt;50%&lt;/span&gt; → &lt;b&gt;35%&lt;/b&gt;">Bash โอกาส: <span class="old-val">50%</span> → <b>35%</b></li>
+                    <li data-en="Bash bonus damage: &lt;span class=&quot;old-val&quot;&gt;1000&lt;/span&gt; → &lt;b&gt;550&lt;/b&gt;">Bash ดาเมจเสริม: <span class="old-val">1000</span> → <b>550</b></li>
+                    <li data-en="Bash stun: &lt;span class=&quot;old-val&quot;&gt;3 s&lt;/span&gt; → &lt;b&gt;1.5 s&lt;/b&gt;">Bash สตัน: <span class="old-val">3 วิ</span> → <b>1.5 วิ</b></li>
+                    <li data-en="Bash boss stun: &lt;span class=&quot;old-val&quot;&gt;0.5 s&lt;/span&gt; → &lt;b&gt;0.35 s&lt;/b&gt;">Bash สตันบอส: <span class="old-val">0.5 วิ</span> → <b>0.35 วิ</b></li>
+                    <li data-en="Mana regen: &lt;span class=&quot;old-val&quot;&gt;10 /s&lt;/span&gt; → &lt;b&gt;8 /s&lt;/b&gt;">ฟื้นมานา: <span class="old-val">10 /วิ</span> → <b>8 /วิ</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🤖</div></div>
+                <div>
+                    <div class="card-name">Krogoth</div>
+                    <div class="card-type">Overclocked EMP</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Triggers every &lt;b&gt;10 attacks&lt;/b&gt;">ออกทุก <b>10 ครั้งที่ตี</b></li>
+                    <li data-en="Enemies within 280: &lt;b&gt;130&lt;/b&gt; damage and &lt;b&gt;18%&lt;/b&gt; slower attacks for 2 seconds">ศัตรูในระยะ 280: ดาเมจ <b>130</b> และตีช้าลง <b>18%</b> นาน 2 วิ</li>
+                    <li data-en="Gains &lt;b&gt;+4 armor&lt;/b&gt; for 2.5 seconds">ตัวเองเกราะ <b>+4</b> นาน 2.5 วิ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>⛓️</div></div>
+                <div>
+                    <div class="card-name">Gravekeeper</div>
+                    <div class="card-type">Soul Tether</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="When an enemy dies within 500 (once every 2 seconds)">เมื่อศัตรูตายในระยะ 500 (ทุก 2 วิ)</li>
+                    <li data-en="Heals the &lt;b&gt;2 lowest-HP allies&lt;/b&gt; within 550 for &lt;b&gt;65&lt;/b&gt; each">ฮีลเพื่อน <b>2 ตัวที่เลือดน้อยสุด</b> ในระยะ 550 ตัวละ <b>65</b></li>
+                    <li data-en="Gives &lt;b&gt;+3 armor&lt;/b&gt; for 3 seconds">ให้เกราะ <b>+3</b> นาน 3 วิ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🐗</div></div>
+                <div>
+                    <div class="card-name">Angry Pig</div>
+                    <div class="card-type">Boar Frenzy</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Below &lt;b&gt;50%&lt;/b&gt; HP, once per wave, for &lt;b&gt;5 seconds&lt;/b&gt;">เลือดต่ำกว่า <b>50%</b> เวฟละ 1 ครั้ง นาน <b>5 วิ</b></li>
+                    <li data-en="&lt;b&gt;45%&lt;/b&gt; faster attacks · &lt;b&gt;20%&lt;/b&gt; lifesteal">ตีไวขึ้น <b>45%</b> · ดูดเลือด <b>20%</b></li>
+                    <li data-en="Takes &lt;b&gt;20%&lt;/b&gt; less damage">โดนดาเมจน้อยลง <b>20%</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🐴</div></div>
+                <div>
+                    <div class="card-name">Cavalier</div>
+                    <div class="card-type">Valiant Lance</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Triggers every &lt;b&gt;9 attacks&lt;/b&gt;">ออกทุก <b>9 ครั้งที่ตี</b></li>
+                    <li data-en="Enemies within 200 take &lt;b&gt;130&lt;/b&gt; damage">ศัตรูในระยะ 200 โดนดาเมจ <b>130</b></li>
+                    <li data-en="Gains &lt;b&gt;+4 armor&lt;/b&gt; for 2.5 seconds">ตัวเองเกราะ <b>+4</b> นาน 2.5 วิ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🌊</div></div>
+                <div>
+                    <div class="card-name">Leviathan</div>
+                    <div class="card-type">Riptide Surge</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Triggers every &lt;b&gt;7 attacks&lt;/b&gt;">ออกทุก <b>7 ครั้งที่ตี</b></li>
+                    <li data-en="Enemies within 250 take &lt;b&gt;130&lt;/b&gt; damage">ศัตรูในระยะ 250 โดนดาเมจ <b>130</b></li>
+                    <li data-en="Attack &lt;b&gt;20%&lt;/b&gt; slower for 2.5 seconds">ตีช้าลง <b>20%</b> นาน 2.5 วิ</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 3 ─────────── -->
+<section class="section reveal" id="s3">
+    <div class="section-header">
+        <div class="section-number">3</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Buffs">บัพ</h2>
+            <div class="section-subtitle">Buffs</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🧌</div></div>
+                <div>
+                    <div class="card-name">Troll Champion</div>
+                    <div class="card-type">Adrenaline Rush</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1000&lt;/span&gt; → &lt;b&gt;1350&lt;/b&gt;">เลือด: <span class="old-val">1000</span> → <b>1350</b></li>
+                    <li data-en="Damage: &lt;span class=&quot;old-val&quot;&gt;105-117&lt;/span&gt; → &lt;b&gt;142-154&lt;/b&gt;">ดาเมจ: <span class="old-val">105-117</span> → <b>142-154</b></li>
+                    <li data-en="Ally move and attack speed: &lt;span class=&quot;old-val&quot;&gt;+12.5%&lt;/span&gt; → &lt;b&gt;+15%&lt;/b&gt;">ความเร็วเดินและตีของเพื่อน: <span class="old-val">+12.5%</span> → <b>+15%</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>⚓</div></div>
+                <div>
+                    <div class="card-name">Admiral (Tier 3)</div>
+                    <div class="card-type">Superiority</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1235&lt;/span&gt; → &lt;b&gt;1650&lt;/b&gt;">เลือด: <span class="old-val">1235</span> → <b>1650</b></li>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;1.5&lt;/span&gt; → &lt;b&gt;1.15&lt;/b&gt;">ความเร็วโจมตี: <span class="old-val">1.5</span> → <b>1.15</b></li>
+                    <li data-en="Ally damage: &lt;span class=&quot;old-val&quot;&gt;+12%&lt;/span&gt; → &lt;b&gt;+16%&lt;/b&gt;">ดาเมจของเพื่อน: <span class="old-val">+12%</span> → <b>+16%</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🪓</div></div>
+                <div>
+                    <div class="card-name">Axe Master</div>
+                    <div class="card-type">Axe Master</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;2800&lt;/span&gt; → &lt;b&gt;3600&lt;/b&gt;">เลือด: <span class="old-val">2800</span> → <b>3600</b></li>
+                    <li data-en="Armor: &lt;span class=&quot;old-val&quot;&gt;1&lt;/span&gt; → &lt;b&gt;5&lt;/b&gt;">เกราะ: <span class="old-val">1</span> → <b>5</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>⚔️</div></div>
+                <div>
+                    <div class="card-name">Knight</div>
+                    <div class="card-type">Knight</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1120&lt;/span&gt; → &lt;b&gt;1400&lt;/b&gt;">เลือด: <span class="old-val">1120</span> → <b>1400</b></li>
+                    <li data-en="Damage: &lt;span class=&quot;old-val&quot;&gt;70-80&lt;/span&gt; → &lt;b&gt;91-101&lt;/b&gt;">ดาเมจ: <span class="old-val">70-80</span> → <b>91-101</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🧟</div></div>
+                <div>
+                    <div class="card-name">Outcast</div>
+                    <div class="card-type">Outcast</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1240&lt;/span&gt; → &lt;b&gt;1500&lt;/b&gt;">เลือด: <span class="old-val">1240</span> → <b>1500</b></li>
+                    <li data-en="Damage: &lt;span class=&quot;old-val&quot;&gt;73-80&lt;/span&gt; → &lt;b&gt;89-96&lt;/b&gt;">ดาเมจ: <span class="old-val">73-80</span> → <b>89-96</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🚢</div></div>
+                <div>
+                    <div class="card-name">War Ship</div>
+                    <div class="card-type">War Ship</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1350&lt;/span&gt; → &lt;b&gt;1700&lt;/b&gt;">เลือด: <span class="old-val">1350</span> → <b>1700</b></li>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;1.25&lt;/span&gt; → &lt;b&gt;1&lt;/b&gt;">ความเร็วโจมตี: <span class="old-val">1.25</span> → <b>1</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>💀</div></div>
+                <div>
+                    <div class="card-name">Lord of Death</div>
+                    <div class="card-type">Lord of Death</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;845&lt;/span&gt; → &lt;b&gt;1050&lt;/b&gt;">เลือด: <span class="old-val">845</span> → <b>1050</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>👻</div></div>
+                <div>
+                    <div class="card-name">Wraith</div>
+                    <div class="card-type">Wraith</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;230&lt;/span&gt; → &lt;b&gt;310&lt;/b&gt;">เลือด: <span class="old-val">230</span> → <b>310</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🐺</div></div>
+                <div>
+                    <div class="card-name">Gnoll Savage</div>
+                    <div class="card-type">Gnoll Savage</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Damage: &lt;span class=&quot;old-val&quot;&gt;52-56&lt;/span&gt; → &lt;b&gt;73-77&lt;/b&gt;">ดาเมจ: <span class="old-val">52-56</span> → <b>73-77</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🏹</div></div>
+                <div>
+                    <div class="card-name">Archer</div>
+                    <div class="card-type">Archer</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Damage: &lt;span class=&quot;old-val&quot;&gt;12-13&lt;/span&gt; → &lt;b&gt;17-18&lt;/b&gt;">ดาเมจ: <span class="old-val">12-13</span> → <b>17-18</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🗡️</div></div>
+                <div>
+                    <div class="card-name">Spirit Of Vengeance</div>
+                    <div class="card-type">Reduced protection</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Damage: &lt;span class=&quot;old-val&quot;&gt;70-96&lt;/span&gt; → &lt;b&gt;116-142&lt;/b&gt;">ดาเมจ: <span class="old-val">70-96</span> → <b>116-142</b></li>
+                    <li data-en="Enemy armor reduction: &lt;span class=&quot;old-val&quot;&gt;2&lt;/span&gt; → &lt;b&gt;3&lt;/b&gt;">ลดเกราะศัตรู: <span class="old-val">2</span> → <b>3</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🌳</div></div>
+                <div>
+                    <div class="card-name">Tree of Time</div>
+                    <div class="card-type">Chrono Trigger</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;1.5&lt;/span&gt; → &lt;b&gt;1.15&lt;/b&gt;">ความเร็วโจมตี: <span class="old-val">1.5</span> → <b>1.15</b></li>
+                    <li data-en="Nearby enemies also &lt;b&gt;attack 10% slower&lt;/b&gt; (used to slow movement only)">ศัตรูใกล้ตัว<b>ตีช้าลง 10%</b> ด้วย (เดิมเดินช้าอย่างเดียว)</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btngreenhydra-1eddccb27a.png" alt="Hydra" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐍</div>'"></div>
+                <div>
+                    <div class="card-name">Hydra</div>
+                    <div class="card-type" data-en="Mitosis">Mitosis</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Splits on death into: &lt;span class=&quot;old-val&quot;&gt;3 copies&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;4 copies&lt;/b&gt;&lt;/span&gt;">ตายแล้วแตกเป็น: <span class="old-val">3 ตัว</span> <span class="arrow">→</span> <span class="new-val-up"><b>4 ตัว</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btndemonworker-2e52867a3c.png" alt="Hellghost" onerror="this.parentElement.innerHTML='<div class=img-fallback>👻</div>'"></div>
+                <div>
+                    <div class="card-name">Hellghost</div>
+                    <div class="card-type" data-en="Cacophony">Cacophony</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Skill radius: &lt;span class=&quot;old-val&quot;&gt;500&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;750&lt;/b&gt;&lt;/span&gt;">ระยะสกิล: <span class="old-val">500</span> <span class="arrow">→</span> <span class="new-val-up"><b>750</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnhellraiser2-65214b53d4.png" alt="Hellraiser" onerror="this.parentElement.innerHTML='<div class=img-fallback>🎸</div>'"></div>
+                <div>
+                    <div class="card-name">Hellraiser</div>
+                    <div class="card-type" data-en="Death Bass">Death Bass</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Skill radius: &lt;span class=&quot;old-val&quot;&gt;700&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;750&lt;/b&gt;&lt;/span&gt;">ระยะสกิล: <span class="old-val">700</span> <span class="arrow">→</span> <span class="new-val-up"><b>750</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btndranaimage-c3ecdd2982.png" alt="Draenei Mage" onerror="this.parentElement.innerHTML='<div class=img-fallback>🔮</div>'"></div>
+                <div>
+                    <div class="card-name">Draenei Mage</div>
+                    <div class="card-type" data-en="Draenei Mage">Draenei Mage</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Attack range: &lt;span class=&quot;old-val&quot;&gt;475&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;550&lt;/b&gt;&lt;/span&gt;">ระยะโจมตี: <span class="old-val">475</span> <span class="arrow">→</span> <span class="new-val-up"><b>550</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnhuntress-4f3c9242b6.png" alt="Nightsaber" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐯</div>'"></div>
+                <div>
+                    <div class="card-name">Nightsaber</div>
+                    <div class="card-type" data-en="Nightsaber">Nightsaber</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Attack cooldown: &lt;span class=&quot;old-val&quot;&gt;0.65&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;0.6&lt;/b&gt;&lt;/span&gt;">ความเร็วโจมตี: <span class="old-val">0.65</span> <span class="arrow">→</span> <span class="new-val-up"><b>0.6</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnancientoflore-51adf18d61.png" alt="Tree of Travel" onerror="this.parentElement.innerHTML='<div class=img-fallback>🌳</div>'"></div>
+                <div>
+                    <div class="card-name">Tree of Travel</div>
+                    <div class="card-type" data-en="Tree of Travel">Tree of Travel</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Armor type: &lt;span class=&quot;old-val&quot;&gt;Medium&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;Heavy&lt;/b&gt;&lt;/span&gt;">ประเภทเกราะ: <span class="old-val">Medium</span> <span class="arrow">→</span> <span class="new-val-up"><b>Heavy</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btndragonpriest-047b299d5d.png" alt="Dragon Priest" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐲</div>'"></div>
+                <div>
+                    <div class="card-name">Dragon Priest</div>
+                    <div class="card-type" data-en="Dragon Breath">Dragon Breath</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Dragon Breath fires every: &lt;span class=&quot;old-val&quot;&gt;4 attacks&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;3 attacks&lt;/b&gt;&lt;/span&gt;">Dragon Breath ออกทุก: <span class="old-val">4 ครั้งที่ตี</span> <span class="arrow">→</span> <span class="new-val-up"><b>3 ครั้งที่ตี</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnkelthuzad-f141f98330.png" alt="Necrolyte" onerror="this.parentElement.innerHTML='<div class=img-fallback>💀</div>'"></div>
+                <div>
+                    <div class="card-name">Necrolyte</div>
+                    <div class="card-type" data-en="Mass Dead">Mass Dead</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;60&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;50&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">60</span> <span class="arrow">→</span> <span class="new-val-up"><b>50</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;60&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;50&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">60</span> <span class="arrow">→</span> <span class="new-val-up"><b>50</b></span></li>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;27 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;30 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">27 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>30 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnchemicalrage-4bb96fb60a.png" alt="Mutant on Steroids" onerror="this.parentElement.innerHTML='<div class=img-fallback>🧪</div>'"></div>
+                <div>
+                    <div class="card-name">Mutant on Steroids</div>
+                    <div class="card-type" data-en="Inject Steroids">Inject Steroids</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Lumber cost: &lt;span class=&quot;old-val&quot;&gt;60&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;40&lt;/b&gt;&lt;/span&gt;">ใช้ไม้: <span class="old-val">60</span> <span class="arrow">→</span> <span class="new-val-up"><b>40</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnskeletonarcher-0b59158846.png" alt="Fire Archer" onerror="this.parentElement.innerHTML='<div class=img-fallback>🔥</div>'"></div>
+                <div>
+                    <div class="card-name">Fire Archer</div>
+                    <div class="card-type" data-en="Fire Arrows">Fire Arrows</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Bonus damage: &lt;span class=&quot;old-val&quot;&gt;30&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;50&lt;/b&gt;&lt;/span&gt;">ดาเมจเสริม: <span class="old-val">30</span> <span class="arrow">→</span> <span class="new-val-up"><b>50</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnskeletonarcher-0b59158846.png" alt="Flaming Shooter" onerror="this.parentElement.innerHTML='<div class=img-fallback>🔥</div>'"></div>
+                <div>
+                    <div class="card-name">Flaming Shooter</div>
+                    <div class="card-type" data-en="Flaming Arrows">Flaming Arrows</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Bonus damage: &lt;span class=&quot;old-val&quot;&gt;85&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;100&lt;/b&gt;&lt;/span&gt;">ดาเมจเสริม: <span class="old-val">85</span> <span class="arrow">→</span> <span class="new-val-up"><b>100</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnskeletalorc-c475dd8fee.png" alt="Skeletor" onerror="this.parentElement.innerHTML='<div class=img-fallback>💀</div>'"></div>
+                <div>
+                    <div class="card-name">Skeletor</div>
+                    <div class="card-type" data-en="Killing Spree">Killing Spree</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Armor: &lt;span class=&quot;old-val&quot;&gt;+10&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;+15&lt;/b&gt;&lt;/span&gt;">เกราะ: <span class="old-val">+10</span> <span class="arrow">→</span> <span class="new-val-up"><b>+15</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btngoblindrillbot-a2dcb010e0.png" alt="Machine Robot" onerror="this.parentElement.innerHTML='<div class=img-fallback>🤖</div>'"></div>
+                <div>
+                    <div class="card-name">Machine Robot</div>
+                    <div class="card-type" data-en="Machine Robot">Machine Robot</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Damage: &lt;span class=&quot;old-val&quot;&gt;105-113&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;113-121&lt;/b&gt;&lt;/span&gt;">ดาเมจ: <span class="old-val">105-113</span> <span class="arrow">→</span> <span class="new-val-up"><b>113-121</b></span></li>
+                    <li data-en="Attack cooldown: &lt;span class=&quot;old-val&quot;&gt;0.48&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;0.45&lt;/b&gt;&lt;/span&gt;">ความเร็วโจมตี: <span class="old-val">0.48</span> <span class="arrow">→</span> <span class="new-val-up"><b>0.45</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnfurion-637da0c31a.png" alt="Archdruid" onerror="this.parentElement.innerHTML='<div class=img-fallback>🌿</div>'"></div>
+                <div>
+                    <div class="card-name">Archdruid</div>
+                    <div class="card-type" data-en="Wrath of Nature">Wrath of Nature</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;15&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;10&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">15</span> <span class="arrow">→</span> <span class="new-val-up"><b>10</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;15&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;10&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">15</span> <span class="arrow">→</span> <span class="new-val-up"><b>10</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnfemaleelfvillager-be8af0a3ef.png" alt="Charmcaster" onerror="this.parentElement.innerHTML='<div class=img-fallback>🌿</div>'"></div>
+                <div>
+                    <div class="card-name">Charmcaster</div>
+                    <div class="card-type" data-en="Wrath of Nature">Wrath of Nature</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;15&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;10&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">15</span> <span class="arrow">→</span> <span class="new-val-up"><b>10</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;15&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;10&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">15</span> <span class="arrow">→</span> <span class="new-val-up"><b>10</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnmarine-3d6af1a553.png" alt="Zeus" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚡</div>'"></div>
+                <div>
+                    <div class="card-name">Zeus</div>
+                    <div class="card-type" data-en="Power Surge">Power Surge</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;10&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;9&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">10</span> <span class="arrow">→</span> <span class="new-val-up"><b>9</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;10&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;9&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">10</span> <span class="arrow">→</span> <span class="new-val-up"><b>9</b></span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 4 ─────────── -->
+<section class="section reveal" id="s4">
+    <div class="section-header">
+        <div class="section-number">4</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Nerfs">เนิฟ</h2>
+            <div class="section-subtitle">Nerfs</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🛡️</div></div>
+                <div>
+                    <div class="card-name">Veteran</div>
+                    <div class="card-type">Veteran</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1450&lt;/span&gt; → &lt;b&gt;1250&lt;/b&gt;">เลือด: <span class="old-val">1450</span> → <b>1250</b></li>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;0.5&lt;/span&gt; → &lt;b&gt;0.58&lt;/b&gt;">ความเร็วโจมตี: <span class="old-val">0.5</span> → <b>0.58</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🛡️</div></div>
+                <div>
+                    <div class="card-name">Elite Veteran</div>
+                    <div class="card-type">Elite Veteran</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;2000&lt;/span&gt; → &lt;b&gt;1750&lt;/b&gt;">เลือด: <span class="old-val">2000</span> → <b>1750</b></li>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;0.5&lt;/span&gt; → &lt;b&gt;0.58&lt;/b&gt;">ความเร็วโจมตี: <span class="old-val">0.5</span> → <b>0.58</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🧛</div></div>
+                <div>
+                    <div class="card-name">Vampire</div>
+                    <div class="card-type">Vampire</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;2000&lt;/span&gt; → &lt;b&gt;1750&lt;/b&gt;">เลือด: <span class="old-val">2000</span> → <b>1750</b></li>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;0.33&lt;/span&gt; → &lt;b&gt;0.46&lt;/b&gt;">ความเร็วโจมตี: <span class="old-val">0.33</span> → <b>0.46</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🦈</div></div>
+                <div>
+                    <div class="card-name">Fangtooth</div>
+                    <div class="card-type">Fangtooth</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1600&lt;/span&gt; → &lt;b&gt;1400&lt;/b&gt;">เลือด: <span class="old-val">1600</span> → <b>1400</b></li>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;0.35&lt;/span&gt; → &lt;b&gt;0.42&lt;/b&gt;">ความเร็วโจมตี: <span class="old-val">0.35</span> → <b>0.42</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🌲</div></div>
+                <div>
+                    <div class="card-name">Tree of Battle</div>
+                    <div class="card-type">Tree of Battle</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;5000&lt;/span&gt; → &lt;b&gt;4200&lt;/b&gt;">เลือด: <span class="old-val">5000</span> → <b>4200</b></li>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;0.5&lt;/span&gt; → &lt;b&gt;0.62&lt;/b&gt;">ความเร็วโจมตี: <span class="old-val">0.5</span> → <b>0.62</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>✝️</div></div>
+                <div>
+                    <div class="card-name">High Priest</div>
+                    <div class="card-type">High Priest</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;0.5&lt;/span&gt; → &lt;b&gt;0.68&lt;/b&gt;">ความเร็วโจมตี: <span class="old-val">0.5</span> → <b>0.68</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>😱</div></div>
+                <div>
+                    <div class="card-name">The Ghost of Pain</div>
+                    <div class="card-type">The Ghost of Pain</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Damage: &lt;span class=&quot;old-val&quot;&gt;159-179&lt;/span&gt; → &lt;b&gt;127-147&lt;/b&gt;">ดาเมจ: <span class="old-val">159-179</span> → <b>127-147</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnseigeenginewithmissles-4517bfb65f.png" alt="Doomsday Machine" onerror="this.parentElement.innerHTML='<div class=img-fallback>🚀</div>'"></div>
+                <div>
+                    <div class="card-name">Doomsday Machine</div>
+                    <div class="card-type" data-en="Overload">Overload</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;+200%&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;+150%&lt;/b&gt;&lt;/span&gt;">ความเร็วโจมตี: <span class="old-val">+200%</span> <span class="arrow">→</span> <span class="new-val-down"><b>+150%</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btndryad-056967670c.png" alt="Meliai" onerror="this.parentElement.innerHTML='<div class=img-fallback>🏹</div>'"></div>
+                <div>
+                    <div class="card-name">Meliai</div>
+                    <div class="card-type" data-en="Meliai">Meliai</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Attack cooldown: &lt;span class=&quot;old-val&quot;&gt;0.45&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;0.5&lt;/b&gt;&lt;/span&gt;">ความเร็วโจมตี: <span class="old-val">0.45</span> <span class="arrow">→</span> <span class="new-val-down"><b>0.5</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnravenform-d4adfb9ca6.png" alt="Violet" onerror="this.parentElement.innerHTML='<div class=img-fallback>🌪️</div>'"></div>
+                <div>
+                    <div class="card-name">Violet</div>
+                    <div class="card-type" data-en="Mana Wind">Mana Wind</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Mana Wind damage: &lt;span class=&quot;old-val&quot;&gt;50&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;45&lt;/b&gt;&lt;/span&gt;">ดาเมจ Mana Wind: <span class="old-val">50</span> <span class="arrow">→</span> <span class="new-val-down"><b>45</b></span></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1000&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;700&lt;/b&gt;&lt;/span&gt;">เลือด: <span class="old-val">1000</span> <span class="arrow">→</span> <span class="new-val-down"><b>700</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnfelguard-7eb3c8a269.png" alt="Gateguard" onerror="this.parentElement.innerHTML='<div class=img-fallback>👹</div>'"></div>
+                <div>
+                    <div class="card-name">Gateguard</div>
+                    <div class="card-type" data-en="Conjure Fiend">Conjure Fiend</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;27 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;30 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">27 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>30 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnfelguardblue-4382515480.png" alt="Harbinger" onerror="this.parentElement.innerHTML='<div class=img-fallback>👹</div>'"></div>
+                <div>
+                    <div class="card-name">Harbinger</div>
+                    <div class="card-type" data-en="Conjure Fanatic">Conjure Fanatic</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;27 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;35 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">27 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>35 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnfelguardblue-4382515480.png" alt="Harbinger Elder" onerror="this.parentElement.innerHTML='<div class=img-fallback>👹</div>'"></div>
+                <div>
+                    <div class="card-name">Harbinger Elder</div>
+                    <div class="card-type" data-en="Conjure Fanatic">Conjure Fanatic</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;27 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;35 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">27 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>35 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnraider-5bb9613963.png" alt="Raider" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐺</div>'"></div>
+                <div>
+                    <div class="card-name">Raider</div>
+                    <div class="card-type" data-en="Summon Wolf">Summon Wolf</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;27 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;30 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">27 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>30 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnchaoswolfrider-bd2492b991.png" alt="Blood Raider" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐺</div>'"></div>
+                <div>
+                    <div class="card-name">Blood Raider</div>
+                    <div class="card-type" data-en="Summon Blood Wolf">Summon Blood Wolf</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;27 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;35 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">27 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>35 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnchaoswolfrider-bd2492b991.png" alt="Blood Raider Alpha" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐺</div>'"></div>
+                <div>
+                    <div class="card-name">Blood Raider Alpha</div>
+                    <div class="card-type" data-en="Summon Blood Wolf">Summon Blood Wolf</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;27 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;35 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">27 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>35 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnnecromancer-bf271acafe.png" alt="Necromancer" onerror="this.parentElement.innerHTML='<div class=img-fallback>💀</div>'"></div>
+                <div>
+                    <div class="card-name">Necromancer</div>
+                    <div class="card-type" data-en="Raise Dead">Raise Dead</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;30 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;40 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">30 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>40 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btndarktrollshadowpriest-7354067ea2.png" alt="Snake Shaman" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐍</div>'"></div>
+                <div>
+                    <div class="card-name">Snake Shaman</div>
+                    <div class="card-type" data-en="Summon Snake">Summon Snake</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;30 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;40 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">30 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>40 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnshadowhunter-42e4ca687e.png" alt="Snake Hunter" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐍</div>'"></div>
+                <div>
+                    <div class="card-name">Snake Hunter</div>
+                    <div class="card-type" data-en="Summon Snaker">Summon Snaker</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;30 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;40 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">30 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>40 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnlichking-f288289dfa.png" alt="Lich King" onerror="this.parentElement.innerHTML='<div class=img-fallback>❄️</div>'"></div>
+                <div>
+                    <div class="card-name">Lich King</div>
+                    <div class="card-type" data-en="Summon Icecrown Overlord">Summon Icecrown Overlord</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;30 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;40 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">30 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>40 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btntauren-aad183dbcf.png" alt="Minotaur" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐂</div>'"></div>
+                <div>
+                    <div class="card-name">Minotaur</div>
+                    <div class="card-type" data-en="Tremor">Tremor</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;7.5 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;10 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">7.5 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>10 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnspiritofvengeance-52eb7cb519.png" alt="Mercurial" onerror="this.parentElement.innerHTML='<div class=img-fallback>👻</div>'"></div>
+                <div>
+                    <div class="card-name">Mercurial</div>
+                    <div class="card-type" data-en="Traumatize">Traumatize</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;7.5 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;10 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">7.5 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>10 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnclockwerkgoblin-c4f430ec8e.png" alt="Clockwerk" onerror="this.parentElement.innerHTML='<div class=img-fallback>🤖</div>'"></div>
+                <div>
+                    <div class="card-name">Clockwerk</div>
+                    <div class="card-type" data-en="Cluster Rockets">Cluster Rockets</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;4.5 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;6 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">4.5 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>6 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnogremagi-d201fb7ba6.png" alt="Ogre Mage" onerror="this.parentElement.innerHTML='<div class=img-fallback>👹</div>'"></div>
+                <div>
+                    <div class="card-name">Ogre Mage</div>
+                    <div class="card-type" data-en="Blood Rush">Blood Rush</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;9 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;10 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">9 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>10 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnfurbolgpanda-65d2b6e672.png" alt="Pandaren" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐼</div>'"></div>
+                <div>
+                    <div class="card-name">Pandaren</div>
+                    <div class="card-type" data-en="Frost Nova">Frost Nova</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;6 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;7 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">6 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>7 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnazuredragon-30249cc2c9.png" alt="Azure Dragon" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐉</div>'"></div>
+                <div>
+                    <div class="card-name">Azure Dragon</div>
+                    <div class="card-type" data-en="Ice Breath">Ice Breath</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;4.5 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;5 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">4.5 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>5 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnjunglebeast-8d91bb3394.png" alt="The Stomper Beast" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐾</div>'"></div>
+                <div>
+                    <div class="card-name">The Stomper Beast</div>
+                    <div class="card-type" data-en="Chilling growl">Chilling growl</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;14.5 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;15 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">14.5 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>15 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btndruidofthetalon-1cc976c177.png" alt="Druid" onerror="this.parentElement.innerHTML='<div class=img-fallback>🌿</div>'"></div>
+                <div>
+                    <div class="card-name">Druid</div>
+                    <div class="card-type" data-en="Chain Lightning">Chain Lightning</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;4.5 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;5 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">4.5 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>5 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnbearform-7a34c0a1bb.png" alt="Greymane" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐻</div>'"></div>
+                <div>
+                    <div class="card-name">Greymane</div>
+                    <div class="card-type" data-en="Battle Cry">Battle Cry</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;11.5 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;15 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">11.5 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>15 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 5 ─────────── -->
+<section class="section reveal" id="s5">
+    <div class="section-header">
+        <div class="section-number">5</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Adjust">ปรับ</h2>
+            <div class="section-subtitle">Adjustments</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnherobloodelfprince-7af215151f.png" alt="Poison Mage" onerror="this.parentElement.innerHTML='<div class=img-fallback>☠️</div>'"></div>
+                <div>
+                    <div class="card-name">Poison Mage</div>
+                    <div class="card-type" data-en="Formerly Blood Mage">เดิมชื่อ Blood Mage</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Name: &lt;span class=&quot;old-val&quot;&gt;Blood Mage&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;Poison Mage&lt;/b&gt;&lt;/span&gt;">ชื่อ: <span class="old-val">Blood Mage</span> <span class="arrow">→</span> <span class="new-val-up"><b>Poison Mage</b></span></li>
+                    <li data-en="Poison Splash damage per sec, per stack: &lt;span class=&quot;old-val&quot;&gt;2% max HP + 30&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;1% max HP + 55&lt;/b&gt;&lt;/span&gt;">Poison Splash ดาเมจต่อวิ ต่อ stack: <span class="old-val">2% เลือดสูงสุด + 30</span> <span class="arrow">→</span> <span class="new-val-down"><b>1% เลือดสูงสุด + 55</b></span></li>
+                    <li data-en="Poison Splash fires every: &lt;span class=&quot;old-val&quot;&gt;5 attacks&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;4 attacks&lt;/b&gt;&lt;/span&gt;">Poison Splash ออกทุก: <span class="old-val">5 ครั้งที่ตี</span> <span class="arrow">→</span> <span class="new-val-up"><b>4 ครั้งที่ตี</b></span></li>
+                    <li data-en="Total damage up to &lt;b&gt;350 per second&lt;/b&gt; · bosses &lt;b&gt;180 per second&lt;/b&gt; (no limit before)">ดาเมจรวมไม่เกิน <b>350 ต่อวิ</b> · บอส <b>180 ต่อวิ</b> (เดิมไม่จำกัด)</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btndoppelganger-c220c86e27.png" alt="Doppelganger" onerror="this.parentElement.innerHTML='<div class=img-fallback>👥</div>'"></div>
+                <div>
+                    <div class="card-name">Doppelganger</div>
+                    <div class="card-type" data-en="Fatality">Fatality</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Attack type: &lt;span class=&quot;old-val&quot;&gt;Chaos&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot; style=&quot;color:var(--gold)&quot;&gt;&lt;b&gt;Normal&lt;/b&gt;&lt;/span&gt;">ประเภทโจมตี: <span class="old-val">Chaos</span> <span class="arrow">→</span> <span class="new-val-down" style="color:var(--gold)"><b>Normal</b></span></li>
+                    <li data-en="Critical chance: &lt;span class=&quot;old-val&quot;&gt;25%&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;20%&lt;/b&gt;&lt;/span&gt;">โอกาสคริ: <span class="old-val">25%</span> <span class="arrow">→</span> <span class="new-val-down"><b>20%</b></span></li>
+                    <li data-en="Critical damage: &lt;span class=&quot;old-val&quot;&gt;x4.5&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;x6&lt;/b&gt;&lt;/span&gt;">ดาเมจคริ: <span class="old-val">x4.5</span> <span class="arrow">→</span> <span class="new-val-up"><b>x6</b></span></li>
+                    <li data-en="Evasion: &lt;span class=&quot;old-val&quot;&gt;30%&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;33%&lt;/b&gt;&lt;/span&gt;">โอกาสหลบ: <span class="old-val">30%</span> <span class="arrow">→</span> <span class="new-val-up"><b>33%</b></span></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;2750&lt;/span&gt; → &lt;b&gt;2350&lt;/b&gt;">เลือด: <span class="old-val">2750</span> → <b>2350</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnherowarden-c0ff34b718.png" alt="Warden" onerror="this.parentElement.innerHTML='<div class=img-fallback>🗡️</div>'"></div>
+                <div>
+                    <div class="card-name">Warden</div>
+                    <div class="card-type" data-en="Coup De Grace · Fan of Knives">Coup De Grace · Fan of Knives</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Coup De Grace: &lt;span class=&quot;old-val&quot;&gt;x4&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;x6&lt;/b&gt;&lt;/span&gt;">Coup De Grace: <span class="old-val">x4</span> <span class="arrow">→</span> <span class="new-val-up"><b>x6</b></span></li>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;20&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;15&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">20</span> <span class="arrow">→</span> <span class="new-val-up"><b>15</b></span></li>
+                    <li data-en="Fan of Knives mana cost: &lt;span class=&quot;old-val&quot;&gt;20&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;15&lt;/b&gt;&lt;/span&gt;">Fan of Knives ใช้มานา: <span class="old-val">20</span> <span class="arrow">→</span> <span class="new-val-up"><b>15</b></span></li>
+                    <li data-en="Armor: &lt;span class=&quot;old-val&quot;&gt;20&lt;/span&gt; → &lt;b&gt;14&lt;/b&gt;">เกราะ: <span class="old-val">20</span> → <b>14</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btngoblinassaulttank-7a01c2934f.png" alt="Assault Tank" onerror="this.parentElement.innerHTML='<div class=img-fallback>💥</div>'"></div>
+                <div>
+                    <div class="card-name">Assault Tank</div>
+                    <div class="card-type" data-en="Cannon bullet">Cannon bullet</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;27%&lt;/b&gt; chance to deal &lt;b&gt;x4.5&lt;/b&gt; damage and &lt;b&gt;stun 1 sec&lt;/b&gt; together (before, it only stunned)">โอกาส <b>27%</b> ยิงกระสุนดาเมจ <b>x4.5</b> และ <b>สตัน 1 วิ</b> พร้อมกัน (เดิมสตันอย่างเดียว ดาเมจไม่คูณ)</li>
+                    <li data-en="Attack speed: &lt;span class=&quot;old-val&quot;&gt;0.4&lt;/span&gt; → &lt;b&gt;0.52&lt;/b&gt;">ความเร็วโจมตี: <span class="old-val">0.4</span> → <b>0.52</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnsasquatch-f98d25be1c.png" alt="Bigfoot" onerror="this.parentElement.innerHTML='<div class=img-fallback>🦶</div>'"></div>
+                <div>
+                    <div class="card-name">Bigfoot</div>
+                    <div class="card-type" data-en="Fissure">Fissure</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;12&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;10&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">12</span> <span class="arrow">→</span> <span class="new-val-up"><b>10</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;12&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;10&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">12</span> <span class="arrow">→</span> <span class="new-val-up"><b>10</b></span></li>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;7 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;9 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">7 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>9 วิ</b></span></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;3000&lt;/span&gt; → &lt;b&gt;3600&lt;/b&gt;">เลือด: <span class="old-val">3000</span> → <b>3600</b></li>
+                    <li data-en="Armor: &lt;span class=&quot;old-val&quot;&gt;3&lt;/span&gt; → &lt;b&gt;5&lt;/b&gt;">เกราะ: <span class="old-val">3</span> → <b>5</b></li>
+                    <li data-en="Fissure damage: &lt;span class=&quot;old-val&quot;&gt;165&lt;/span&gt; → &lt;b&gt;260&lt;/b&gt;">ดาเมจ Fissure: <span class="old-val">165</span> → <b>260</b></li>
+                    <li data-en="Stun: &lt;span class=&quot;old-val&quot;&gt;0.5 s&lt;/span&gt; → &lt;b&gt;0.75 s&lt;/b&gt;">สตัน: <span class="old-val">0.5 วิ</span> → <b>0.75 วิ</b></li>
+                    <li data-en="Boss stun: &lt;span class=&quot;old-val&quot;&gt;0.45 s&lt;/span&gt; → &lt;b&gt;0.35 s&lt;/b&gt;">สตันบอส: <span class="old-val">0.45 วิ</span> → <b>0.35 วิ</b></li>
+                    <li data-en="Enemies hit &lt;b&gt;attack 20% slower&lt;/b&gt; for 2.5 seconds">ศัตรูที่โดน<b>ตีช้าลง 20%</b> นาน 2.5 วิ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btndoomguard-eae117bddd.png" alt="Hades" onerror="this.parentElement.innerHTML='<div class=img-fallback>👹</div>'"></div>
+                <div>
+                    <div class="card-name">Hades</div>
+                    <div class="card-type" data-en="Diablo">Diablo</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;50&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;60&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">50</span> <span class="arrow">→</span> <span class="new-val-up"><b>60</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;50&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;40&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">50</span> <span class="arrow">→</span> <span class="new-val-up"><b>40</b></span></li>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;22.5 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;30 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">22.5 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>30 วิ</b></span></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1475&lt;/span&gt; → &lt;b&gt;1750&lt;/b&gt;">เลือด: <span class="old-val">1475</span> → <b>1750</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🌍</div></div>
+                <div>
+                    <div class="card-name">Grinding Earth</div>
+                    <div class="card-type">Shockwave</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Throws Shockwave &lt;b&gt;without stopping its attacks&lt;/b&gt;">ยิง Shockwave โดย<b>ไม่หยุดตี</b></li>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;1 s&lt;/span&gt; → &lt;b&gt;2.5 s&lt;/b&gt;">คูลดาวน์: <span class="old-val">1 วิ</span> → <b>2.5 วิ</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🦣</div></div>
+                <div>
+                    <div class="card-name">MagnataurBrown</div>
+                    <div class="card-type">Shockwave</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Throws Shockwave &lt;b&gt;without stopping its attacks&lt;/b&gt;">ยิง Shockwave โดย<b>ไม่หยุดตี</b></li>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;1 s&lt;/span&gt; → &lt;b&gt;2.5 s&lt;/b&gt;">คูลดาวน์: <span class="old-val">1 วิ</span> → <b>2.5 วิ</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🪓</div></div>
+                <div>
+                    <div class="card-name">Chaos Axe Master</div>
+                    <div class="card-type">Whirlwind of Chaos Axes</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;No longer magic immune&lt;/b&gt; while spinning, so creeps with magic attacks can hit it">ตอนหมุน<b>ไม่กันเวทแล้ว</b> ครีปที่ตีด้วยเวทตีโดน</li>
+                    <li data-en="The same goes for Axe Master">Axe Master ก็เหมือนกัน</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnchaosgrunt-0c2e19a468.png" alt="Wolverine" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐺</div>'"></div>
+                <div>
+                    <div class="card-name">Wolverine</div>
+                    <div class="card-type" data-en="Berserk">Berserk</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="First time below &lt;b&gt;70%&lt;/b&gt; HP: attack and move &lt;b&gt;60%&lt;/b&gt; faster until the fight ends">เลือดต่ำกว่า <b>70%</b> ครั้งแรก: ตีและเดินไวขึ้น <b>60%</b> ไปจนจบไฟต์</li>
+                    <li data-en="Before: 40% / 60% / 80% faster below 80% / 60% / 40% HP">เดิมต้องต่ำกว่า 80% / 60% / 40% ได้ 40% / 60% / 80%</li>
+                    <li data-en="The last stand below &lt;b&gt;20%&lt;/b&gt; HP is unchanged">ช่วงฮึดตอนเลือดต่ำกว่า <b>20%</b> เหมือนเดิม</li>
+                    <li data-en="Finishing Blow chance: &lt;span class=&quot;old-val&quot;&gt;5%&lt;/span&gt; → &lt;b&gt;7%&lt;/b&gt;">โอกาส Finishing Blow: <span class="old-val">5%</span> → <b>7%</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnfrostwyrm-fcc2a8f27e.png" alt="Death Dragon" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐉</div>'"></div>
+                <div>
+                    <div class="card-name">Death Dragon</div>
+                    <div class="card-type" data-en="Death Dragon">Death Dragon</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Attack type: &lt;span class=&quot;old-val&quot;&gt;Chaos&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot; style=&quot;color:var(--gold)&quot;&gt;&lt;b&gt;Normal&lt;/b&gt;&lt;/span&gt;">ประเภทโจมตี: <span class="old-val">Chaos</span> <span class="arrow">→</span> <span class="new-val-down" style="color:var(--gold)"><b>Normal</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnheroarchmage-63f25ab843.png" alt="Archmage" onerror="this.parentElement.innerHTML='<div class=img-fallback>🧙</div>'"></div>
+                <div>
+                    <div class="card-name">Archmage</div>
+                    <div class="card-type" data-en="Arcane Refresh">Arcane Refresh</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Units refreshed (Lv2): &lt;span class=&quot;old-val&quot;&gt;1&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;2&lt;/b&gt;&lt;/span&gt;">รีคูลดาวน์ให้ (Lv2): <span class="old-val">1 ตัว</span> <span class="arrow">→</span> <span class="new-val-up"><b>2 ตัว</b></span></li>
+                    <li data-en="Units refreshed (Lv3): &lt;span class=&quot;old-val&quot;&gt;1&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;3&lt;/b&gt;&lt;/span&gt;">รีคูลดาวน์ให้ (Lv3): <span class="old-val">1 ตัว</span> <span class="arrow">→</span> <span class="new-val-up"><b>3 ตัว</b></span></li>
+                    <li data-en="Range: &lt;span class=&quot;old-val&quot;&gt;800&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;600&lt;/b&gt;&lt;/span&gt;">ระยะ: <span class="old-val">800</span> <span class="arrow">→</span> <span class="new-val-down"><b>600</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnkeeperofthegrove-7e61666ecf.png" alt="Keeper of the Grove" onerror="this.parentElement.innerHTML='<div class=img-fallback>🌿</div>'"></div>
+                <div>
+                    <div class="card-name">Keeper of the Grove</div>
+                    <div class="card-type" data-en="Nature's Vigor">Nature's Vigor</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Now a &lt;b&gt;group heal&lt;/b&gt; (before, it gave +5% / +10% max HP at wave start)">เปลี่ยนเป็น <b>ฮีลหมู่</b> (เดิมเพิ่มเลือดสูงสุด 5% / 10% ตอนเริ่มเวฟ)</li>
+                    <li data-en="Heals &lt;b&gt;10% / 20%&lt;/b&gt; of max HP (Lv2 / Lv3)">ฮีล <b>10% / 20%</b> ของเลือดสูงสุด (Lv2 / Lv3)</li>
+                    <li data-en="Heals &lt;b&gt;the whole team's units&lt;/b&gt; in range, except the King">ฮีล <b>ยูนิตทั้งทีม</b> ในระยะ ไม่รวม King</li>
+                    <li data-en="Range: &lt;span class=&quot;old-val&quot;&gt;800&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;1200&lt;/b&gt;&lt;/span&gt;">ระยะ: <span class="old-val">800</span> <span class="arrow">→</span> <span class="new-val-up"><b>1200</b></span></li>
+                    <li data-en="Used automatically when a unit in range is below &lt;b&gt;70%&lt;/b&gt; HP">ใช้เองเมื่อมียูนิตในระยะเลือดต่ำกว่า <b>70%</b></li>
+                    <li data-en="Mana &lt;b&gt;15&lt;/b&gt; · Cooldown &lt;b&gt;15 sec&lt;/b&gt;">มานา <b>15</b> · คูลดาวน์ <b>15 วิ</b></li>
+                    <li data-en="The same unit can be healed once every &lt;b&gt;5 sec&lt;/b&gt;">ยูนิตตัวเดิมรับฮีลซ้ำได้ทุก <b>5 วิ</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnheroblademaster-80c99294a1.png" alt="Blademaster" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Blademaster</div>
+                    <div class="card-type" data-en="Mirror Image">Mirror Image</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;60&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;30&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">60</span> <span class="arrow">→</span> <span class="new-val-up"><b>30</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;60&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;30&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">60</span> <span class="arrow">→</span> <span class="new-val-up"><b>30</b></span></li>
+                    <li data-en="Mana regen: &lt;span class=&quot;old-val&quot;&gt;1 /sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;0.5 /sec&lt;/b&gt;&lt;/span&gt;">ฟื้นมานา: <span class="old-val">1 /วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>0.5 /วิ</b></span></li>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;34 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;45 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">34 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>45 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnchaosblademaster-a4d029f81f.png" alt="Chaos Blademaster" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Chaos Blademaster</div>
+                    <div class="card-type" data-en="Mirror Image">Mirror Image</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;45&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;30&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">45</span> <span class="arrow">→</span> <span class="new-val-up"><b>30</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;45&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;30&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">45</span> <span class="arrow">→</span> <span class="new-val-up"><b>30</b></span></li>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;34 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;45 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">34 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>45 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btndragonhawk-3a67456f2d.png" alt="Maverick" onerror="this.parentElement.innerHTML='<div class=img-fallback>🦅</div>'"></div>
+                <div>
+                    <div class="card-name">Maverick</div>
+                    <div class="card-type" data-en="Mirage">Mirage</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;60&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;30&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">60</span> <span class="arrow">→</span> <span class="new-val-up"><b>30</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;60&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;30&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">60</span> <span class="arrow">→</span> <span class="new-val-up"><b>30</b></span></li>
+                    <li data-en="Mana regen: &lt;span class=&quot;old-val&quot;&gt;1 /sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;0.5 /sec&lt;/b&gt;&lt;/span&gt;">ฟื้นมานา: <span class="old-val">1 /วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>0.5 /วิ</b></span></li>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;34 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;45 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">34 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>45 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnsorceress-90b847f843.png" alt="Flame Slayer" onerror="this.parentElement.innerHTML='<div class=img-fallback>🔥</div>'"></div>
+                <div>
+                    <div class="card-name">Flame Slayer</div>
+                    <div class="card-type" data-en="Fire Shot">Fire Shot</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;15&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;20&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">15</span> <span class="arrow">→</span> <span class="new-val-down"><b>20</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;15&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;12&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">15</span> <span class="arrow">→</span> <span class="new-val-up"><b>12</b></span></li>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;5 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;3.5 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">5 วิ</span> <span class="arrow">→</span> <span class="new-val-up"><b>3.5 วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 6 ─────────── -->
+<section class="section reveal" id="s6">
+    <div class="section-header">
+        <div class="section-number">6</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="New screen">หน้าจอใหม่</h2>
+            <div class="section-subtitle">New Screen</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>📋</div></div>
+                <div>
+                    <div class="card-name" data-en="Player board">ตารางผู้เล่น</div>
+                    <div class="card-type" data-en="Screen">หน้าจอ</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="A &lt;b&gt;new player board&lt;/b&gt; that can fold to just your row">ตารางผู้เล่น<b>แบบใหม่</b> พับเหลือแถวของตัวเองได้</li>
+                    <li data-en="Type &lt;b&gt;-ui off&lt;/b&gt; for the classic board · &lt;b&gt;-ui on&lt;/b&gt; for the new one">พิมพ์ <b>-ui off</b> กลับไปใช้ตารางเดิม · <b>-ui on</b> ใช้แบบใหม่</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>👾</div></div>
+                <div>
+                    <div class="card-name" data-en="Next wave window">หน้าต่างเวฟถัดไป</div>
+                    <div class="card-type" data-en="Screen">หน้าจอ</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Shows the &lt;b&gt;attack and armor type&lt;/b&gt; of the next wave">บอก<b>ประเภทตีและเกราะ</b>ของเวฟถัดไป</li>
+                    <li data-en="Shows &lt;b&gt;which attack types are strong&lt;/b&gt; against it">บอกว่า<b>ประเภทตีไหนแรง</b>กับเวฟนั้น</li>
+                    <li data-en="Shows the recommended value, the kick value and the gold">บอก value ที่แนะนำ ค่าที่จะโดนเตะ และทองที่ได้</li>
+                    <li data-en="&lt;b&gt;Warns you&lt;/b&gt; when your army value is below the kick value">value ต่ำกว่าเกณฑ์เตะ <b>มีข้อความเตือน</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>⏱️</div></div>
+                <div>
+                    <div class="card-name" data-en="Skill buttons">ปุ่มสกิล</div>
+                    <div class="card-type" data-en="Screen">หน้าจอ</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;Cooldown seconds&lt;/b&gt; on the buttons">มี<b>เลขวินาทีคูลดาวน์</b>บนปุ่ม</li>
+                    <li data-en="&lt;b&gt;Hotkey letters&lt;/b&gt; on the buttons">มี<b>ตัวอักษรคีย์ลัด</b>บนปุ่ม</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>⚙️</div></div>
+                <div>
+                    <div class="card-name" data-en="Settings window">หน้าตั้งค่า</div>
+                    <div class="card-type" data-en="Settings">ตั้งค่า</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Type &lt;b&gt;-setting&lt;/b&gt; to open it">พิมพ์ <b>-setting</b> เพื่อเปิด</li>
+                    <li data-en="Thai &lt;b&gt;-thai&lt;/b&gt; · English &lt;b&gt;-eng&lt;/b&gt;">ภาษาไทย <b>-thai</b> · อังกฤษ <b>-eng</b></li>
+                    <li data-en="FPS limit: 60 / 90 / 120 / 144 / none">จำกัด FPS: 60 / 90 / 120 / 144 / ไม่จำกัด</li>
+                    <li data-en="Wide screen &lt;b&gt;-wide&lt;/b&gt; · FPS and memory &lt;b&gt;-perf&lt;/b&gt;">จอกว้าง <b>-wide</b> · โชว์ FPS และแรม <b>-perf</b></li>
+                    <li data-en="On a slow computer use light graphics &lt;b&gt;-lite on&lt;/b&gt;">เครื่องช้าใช้ภาพเบา <b>-lite on</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🔍</div></div>
+                <div>
+                    <div class="card-name" data-en="Camera and commands">กล้องและคำสั่ง</div>
+                    <div class="card-type" data-en="Settings">ตั้งค่า</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Zoom with the &lt;b&gt;mouse wheel&lt;/b&gt; or &lt;b&gt;-zoom&lt;/b&gt; 50 to 450">ซูมด้วย<b>ลูกกลิ้งเมาส์</b> หรือ <b>-zoom</b> 50 ถึง 450</li>
+                    <li data-en="See every command with &lt;b&gt;-help&lt;/b&gt;">ดูคำสั่งทั้งหมด <b>-help</b></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 7 ─────────── -->
+<section class="section reveal" id="s7">
+    <div class="section-header">
+        <div class="section-number">7</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="King">King</h2>
+            <div class="section-subtitle">King</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnshockwave-9f6cf6f5d8.png" alt="Shockwave" onerror="this.parentElement.innerHTML='<div class=img-fallback>👑</div>'"></div>
+                <div>
+                    <div class="card-name">Shockwave</div>
+                    <div class="card-type" data-en="King">King</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Damage added per wave: &lt;span class=&quot;old-val&quot;&gt;50&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;35&lt;/b&gt;&lt;/span&gt;">ดาเมจที่เพิ่มต่อเวฟ: <span class="old-val">50</span> <span class="arrow">→</span> <span class="new-val-down"><b>35</b></span></li>
+                    <li data-en="Damage at wave 20 (without the 5% max HP): &lt;span class=&quot;old-val&quot;&gt;1,100&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;800&lt;/b&gt;&lt;/span&gt;">ดาเมจเวฟ 20 (ไม่รวม 5% เลือดสูงสุด): <span class="old-val">1,100</span> <span class="arrow">→</span> <span class="new-val-down"><b>800</b></span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 8 ─────────── -->
+<section class="section reveal" id="s8">
+    <div class="section-header">
+        <div class="section-number">8</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Mana system">ระบบมานา</h2>
+            <div class="section-subtitle">Mana</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnheroarchmage-63f25ab843.png" alt="Mana system back to 2.9c" onerror="this.parentElement.innerHTML='<div class=img-fallback>💧</div>'"></div>
+                <div>
+                    <div class="card-name" data-en="Mana system back to 2.9c">ระบบมานากลับไปแบบ 2.9c</div>
+                    <div class="card-type" data-en="Mana · Cooldowns">มานา · คูลดาวน์</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Mana and cooldown changes made since 2.9e are &lt;b&gt;reverted&lt;/b&gt;">มานาและคูลดาวน์ที่ปรับไปตั้งแต่ 2.9e <b>ย้อนกลับเป็นค่าเดิม</b></li>
+                    <li data-en="Mana auras are a &lt;b&gt;% of max mana&lt;/b&gt; again">ออร่าฟื้นมานากลับมาคิดเป็น <b>% ของมานาสูงสุด</b></li>
+                    <li data-en="Old and new values for each unit are under &lt;b&gt;Buffs&lt;/b&gt;, &lt;b&gt;Nerfs&lt;/b&gt; and &lt;b&gt;Adjustments&lt;/b&gt;">ค่าเก่าและค่าใหม่ของแต่ละตัว ดูได้ในหมวด <b>บัพ</b> · <b>เนิฟ</b> · <b>ปรับ</b></li>
+                    <li data-en="&lt;b&gt;Holy Knight&lt;/b&gt;, &lt;b&gt;Death Dragon&lt;/b&gt;, &lt;b&gt;Phoenix&lt;/b&gt; and &lt;b&gt;Poison Mage&lt;/b&gt; keep their current values">ยกเว้น <b>Holy Knight</b> · <b>Death Dragon</b> · <b>Phoenix</b> · <b>Poison Mage</b> ใช้ค่าปัจจุบันต่อ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnheroarchmage-63f25ab843.png" alt="Archmage" onerror="this.parentElement.innerHTML='<div class=img-fallback>🧙</div>'"></div>
+                <div>
+                    <div class="card-name">Archmage</div>
+                    <div class="card-type" data-en="Mana aura">ออร่าฟื้นมานา</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Lv1: &lt;span class=&quot;old-val&quot;&gt;0.25 /sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;5% /sec&lt;/b&gt;&lt;/span&gt;">Lv1: <span class="old-val">0.25 /วิ</span> <span class="arrow">→</span> <span class="new-val-up"><b>5% /วิ</b></span></li>
+                    <li data-en="Lv2: &lt;span class=&quot;old-val&quot;&gt;0.5 /sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;10% /sec&lt;/b&gt;&lt;/span&gt;">Lv2: <span class="old-val">0.5 /วิ</span> <span class="arrow">→</span> <span class="new-val-up"><b>10% /วิ</b></span></li>
+                    <li data-en="Lv3: &lt;span class=&quot;old-val&quot;&gt;1 /sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;15% /sec&lt;/b&gt;&lt;/span&gt;">Lv3: <span class="old-val">1 /วิ</span> <span class="arrow">→</span> <span class="new-val-up"><b>15% /วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnbanditmage-dbfded946f.png" alt="Disciple" onerror="this.parentElement.innerHTML='<div class=img-fallback>🔵</div>'"></div>
+                <div>
+                    <div class="card-name">Disciple</div>
+                    <div class="card-type" data-en="Mana aura">ออร่าฟื้นมานา</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Mana regen: &lt;span class=&quot;old-val&quot;&gt;0.25 /sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;1% /sec&lt;/b&gt;&lt;/span&gt;">ฟื้นมานา: <span class="old-val">0.25 /วิ</span> <span class="arrow">→</span> <span class="new-val-up"><b>1% /วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnghostmage-b33327d36d.png" alt="Messiah" onerror="this.parentElement.innerHTML='<div class=img-fallback>🔵</div>'"></div>
+                <div>
+                    <div class="card-name">Messiah</div>
+                    <div class="card-type" data-en="Mana aura">ออร่าฟื้นมานา</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Mana regen: &lt;span class=&quot;old-val&quot;&gt;0.5 /sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;2% /sec&lt;/b&gt;&lt;/span&gt;">ฟื้นมานา: <span class="old-val">0.5 /วิ</span> <span class="arrow">→</span> <span class="new-val-up"><b>2% /วิ</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnheropaladin-9429867f65.png" alt="Heroes Lv2 and Lv3" onerror="this.parentElement.innerHTML='<div class=img-fallback>🦸</div>'"></div>
+                <div>
+                    <div class="card-name" data-en="Heroes Lv2 and Lv3">Hero Lv2 และ Lv3</div>
+                    <div class="card-type" data-en="Hero buff skills">สกิลบัพของ Hero</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Max mana: &lt;span class=&quot;old-val&quot;&gt;20&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;15&lt;/b&gt;&lt;/span&gt;">มานาสูงสุด: <span class="old-val">20</span> <span class="arrow">→</span> <span class="new-val-up"><b>15</b></span></li>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;20&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;15&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">20</span> <span class="arrow">→</span> <span class="new-val-up"><b>15</b></span></li>
+                    <li data-en="Cooldown: &lt;span class=&quot;old-val&quot;&gt;11.5 sec&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;15 sec&lt;/b&gt;&lt;/span&gt;">คูลดาวน์: <span class="old-val">11.5 วิ</span> <span class="arrow">→</span> <span class="new-val-down"><b>15 วิ</b></span></li>
+                    <li data-en="Paladin · Mountain King · Tauren Chieftain · Death Knight · Dread Lord · Priestess of the Moon · Dragon Knight">Paladin · Mountain King · Tauren Chieftain · Death Knight · Dread Lord · Priestess of the Moon · Dragon Knight</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 9 ─────────── -->
+<section class="section reveal" id="s9">
+    <div class="section-header">
+        <div class="section-number">9</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Sends">ตัวส่ง</h2>
+            <div class="section-subtitle">Sends</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>😈</div></div>
+                <div>
+                    <div class="card-name">Demon</div>
+                    <div class="card-type" data-en="Send">ตัวส่ง</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;Now immune to magic&lt;/b&gt; (it was not before)"><b>กันเวทแล้ว</b> สกิลเวททำอะไรไม่ได้ (เดิมไม่กัน)</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🧟</div></div>
+                <div>
+                    <div class="card-name">Ghoul</div>
+                    <div class="card-type" data-en="Send">ตัวส่ง</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Attacks steal &lt;b&gt;15%&lt;/b&gt; life">ดูดเลือดจากการตี <b>15%</b></li>
+                    <li data-en="The tooltip used to say 30%, but the skill &lt;b&gt;did nothing&lt;/b&gt;">เดิมคำอธิบายเขียน 30% แต่<b>สกิลไม่ทำงาน</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnwyvernrider-6c73c29dc4.png" alt="Wyvern" onerror="this.parentElement.innerHTML='<div class=img-fallback>📦</div>'"></div>
+                <div>
+                    <div class="card-name">Wyvern</div>
+                    <div class="card-type" data-en="Send">ตัวส่ง</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Attack cooldown: &lt;span class=&quot;old-val&quot;&gt;0.25&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;0.35&lt;/b&gt;&lt;/span&gt;">ความเร็วโจมตี: <span class="old-val">0.25</span> <span class="arrow">→</span> <span class="new-val-down"><b>0.35</b></span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 10 ─────────── -->
+<section class="section reveal" id="s10">
+    <div class="section-header">
+        <div class="section-number">10</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Creeps">ครีป</h2>
+            <div class="section-subtitle">Creeps</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnrockgolem-184d32c153.png" alt="Rock Golem" onerror="this.parentElement.innerHTML='<div class=img-fallback>👾</div>'"></div>
+                <div>
+                    <div class="card-name">Rock Golem</div>
+                    <div class="card-type" data-en="Wave 6">เวฟ 6</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Magic Resistance (less damage from skills): &lt;span class=&quot;old-val&quot;&gt;0%&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;20%&lt;/b&gt;&lt;/span&gt;">Magic Resistance (ลดดาเมจจากสกิล): <span class="old-val">0%</span> <span class="arrow">→</span> <span class="new-val-up"><b>20%</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnclockwerkgoblin-c4f430ec8e.png" alt="Clockwerk Goblin" onerror="this.parentElement.innerHTML='<div class=img-fallback>👾</div>'"></div>
+                <div>
+                    <div class="card-name">Clockwerk Goblin</div>
+                    <div class="card-type" data-en="Wave 11">เวฟ 11</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Magic Resistance (less damage from skills): &lt;span class=&quot;old-val&quot;&gt;0%&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;20%&lt;/b&gt;&lt;/span&gt;">Magic Resistance (ลดดาเมจจากสกิล): <span class="old-val">0%</span> <span class="arrow">→</span> <span class="new-val-up"><b>20%</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnfleshgolem-7a78dfcd9f.png" alt="Flesh Golem" onerror="this.parentElement.innerHTML='<div class=img-fallback>👾</div>'"></div>
+                <div>
+                    <div class="card-name">Flesh Golem</div>
+                    <div class="card-type" data-en="Wave 17">เวฟ 17</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Magic Resistance (less damage from skills): &lt;span class=&quot;old-val&quot;&gt;0%&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;20%&lt;/b&gt;&lt;/span&gt;">Magic Resistance (ลดดาเมจจากสกิล): <span class="old-val">0%</span> <span class="arrow">→</span> <span class="new-val-up"><b>20%</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnwareagle-a7e25d2d42.png" alt="Hawk" onerror="this.parentElement.innerHTML='<div class=img-fallback>🦅</div>'"></div>
+                <div>
+                    <div class="card-name">Hawk</div>
+                    <div class="card-type" data-en="Wave 5">เวฟ 5</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Flies over sends and ground units and &lt;b&gt;no longer gets stuck behind them&lt;/b&gt;">บินผ่านตัวส่งและตัวเดินดินได้ <b>ไม่เดินติดกันแล้ว</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnwindserpent-ac5f8138f5.png" alt="Couatl" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐉</div>'"></div>
+                <div>
+                    <div class="card-name">Couatl</div>
+                    <div class="card-type" data-en="Wave 13">เวฟ 13</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Flies over sends and ground units and &lt;b&gt;no longer gets stuck behind them&lt;/b&gt;">บินผ่านตัวส่งและตัวเดินดินได้ <b>ไม่เดินติดกันแล้ว</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnsludgecreature-58b31fb8e8.png" alt="Sludge Flinger" onerror="this.parentElement.innerHTML='<div class=img-fallback>👾</div>'"></div>
+                <div>
+                    <div class="card-name">Sludge Flinger</div>
+                    <div class="card-type" data-en="Wave 18">เวฟ 18</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Count: &lt;span class=&quot;old-val&quot;&gt;80&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;70&lt;/b&gt;&lt;/span&gt;">จำนวน: <span class="old-val">80</span> <span class="arrow">→</span> <span class="new-val-down"><b>70</b></span></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;10,000&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;12,000&lt;/b&gt;&lt;/span&gt;">เลือด: <span class="old-val">10,000</span> <span class="arrow">→</span> <span class="new-val-up"><b>12,000</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnspider-20c640d399.png" alt="Giant Spider" onerror="this.parentElement.innerHTML='<div class=img-fallback>🕷️</div>'"></div>
+                <div>
+                    <div class="card-name">Giant Spider</div>
+                    <div class="card-type" data-en="Wave 19">เวฟ 19</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Count: &lt;span class=&quot;old-val&quot;&gt;80&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;70&lt;/b&gt;&lt;/span&gt;">จำนวน: <span class="old-val">80</span> <span class="arrow">→</span> <span class="new-val-down"><b>70</b></span></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;13,500&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;15,000&lt;/b&gt;&lt;/span&gt;">เลือด: <span class="old-val">13,500</span> <span class="arrow">→</span> <span class="new-val-up"><b>15,000</b></span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 11 ─────────── -->
+<section class="section reveal" id="s11">
+    <div class="section-header">
+        <div class="section-number">11</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Bug fixes">แก้บัค</h2>
+            <div class="section-subtitle">Bug Fixes</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btndragonpriest-047b299d5d.png" alt="Dragon Priest" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐲</div>'"></div>
+                <div>
+                    <div class="card-name">Dragon Priest</div>
+                    <div class="card-type" data-en="Dragon Breath">Dragon Breath</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="The skill fires after &lt;b&gt;3 real attacks&lt;/b&gt;">ตีออกจริงครบ <b>3 ครั้ง</b> สกิลถึงออก</li>
+                    <li data-en="Before, the wind-up counted, so it fired too early">เดิมนับตั้งแต่ตอนง้าง สกิลเลยออกก่อนตีครบ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnherobloodelfprince-7af215151f.png" alt="Poison Mage" onerror="this.parentElement.innerHTML='<div class=img-fallback>☠️</div>'"></div>
+                <div>
+                    <div class="card-name">Poison Mage</div>
+                    <div class="card-type" data-en="Poison Splash">Poison Splash</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="The skill fires after &lt;b&gt;4 real attacks&lt;/b&gt;">ตีออกจริงครบ <b>4 ครั้ง</b> สกิลถึงออก</li>
+                    <li data-en="Before, the wind-up counted, so it fired too early">เดิมนับตั้งแต่ตอนง้าง สกิลเลยออกก่อนตีครบ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnmagnataur-5f68395582.png" alt="Skills at the King" onerror="this.parentElement.innerHTML='<div class=img-fallback>🐞</div>'"></div>
+                <div>
+                    <div class="card-name" data-en="Skills at the King">สกิลหน้า King</div>
+                    <div class="card-type" data-en="Many units, e.g. MagnataurBrown">ยูนิตหลายตัว เช่น MagnataurBrown</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Units &lt;b&gt;cast their skills again&lt;/b&gt; after moving to the King (before, they stood at full mana without casting)">วาปไปหน้า King แล้ว<b>ใช้สกิลได้ตามปกติ</b> (เดิมมานาเต็มแต่ไม่ร่าย)</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>⚔️</div></div>
+                <div>
+                    <div class="card-name">PvP</div>
+                    <div class="card-type" data-en="Arena">Arena</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Units that drift apart now &lt;b&gt;walk to the nearest enemy&lt;/b&gt;">ยูนิตที่เดินแยกกัน จะ<b>เดินกลับไปหาศัตรูที่ใกล้ที่สุด</b>เอง</li>
+                    <li data-en="The &lt;b&gt;2 minute&lt;/b&gt; limit stays; fixed cases where the explosion did not happen">ครบ <b>2 นาที</b> แล้วระเบิดเสมอกันเหมือนเดิม แก้กรณีที่บางครั้งไม่ระเบิด</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnnagamyrmidonroyalguard-5501ba9dd2.png" alt="Naga Royal Guard" onerror="this.parentElement.innerHTML='<div class=img-fallback>🔱</div>'"></div>
+                <div>
+                    <div class="card-name">Naga Royal Guard</div>
+                    <div class="card-type" data-en="Conjure Oceanus">Conjure Oceanus</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;60&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;40&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">60</span> <span class="arrow">→</span> <span class="new-val-up"><b>40</b></span></li>
+                    <li data-en="Summons &lt;b&gt;2&lt;/b&gt; Oceanus again every &lt;b&gt;40 sec&lt;/b&gt; (before, only once)">เรียก Oceanus <b>2 ตัว</b> ซ้ำได้ทุก <b>40 วิ</b> (เดิมเรียกได้ครั้งเดียว)</li>
+                    <li data-en="Oceanus appear &lt;b&gt;behind the Naga&lt;/b&gt;, inside the lane">Oceanus เกิด<b>ด้านหลัง Naga</b> ไม่หลุดออกนอกเลน</li>
+                    <li data-en="The skill icon now shows its &lt;b&gt;cooldown&lt;/b&gt;">ดู<b>คูลดาวน์</b>ที่ไอคอนสกิลได้</li>
+                    <li data-en="Summoned Oceanus &lt;b&gt;no longer gain Oceanic Resonance&lt;/b&gt;">Oceanus ที่เรียก<b>ไม่ได้บัพ Oceanic Resonance</b> แล้ว</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnnagamyrmidonroyalguard-5501ba9dd2.png" alt="Naga Royal Commander" onerror="this.parentElement.innerHTML='<div class=img-fallback>🔱</div>'"></div>
+                <div>
+                    <div class="card-name">Naga Royal Commander</div>
+                    <div class="card-type" data-en="Conjure Oceanus">Conjure Oceanus</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Mana cost: &lt;span class=&quot;old-val&quot;&gt;60&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;40&lt;/b&gt;&lt;/span&gt;">มานาที่ใช้: <span class="old-val">60</span> <span class="arrow">→</span> <span class="new-val-up"><b>40</b></span></li>
+                    <li data-en="Summons &lt;b&gt;4&lt;/b&gt; Oceanus again every &lt;b&gt;40 sec&lt;/b&gt; (before, only once)">เรียก Oceanus <b>4 ตัว</b> ซ้ำได้ทุก <b>40 วิ</b> (เดิมเรียกได้ครั้งเดียว)</li>
+                    <li data-en="Oceanus appear &lt;b&gt;behind the Naga&lt;/b&gt;, inside the lane">Oceanus เกิด<b>ด้านหลัง Naga</b> ไม่หลุดออกนอกเลน</li>
+                    <li data-en="The skill icon now shows its &lt;b&gt;cooldown&lt;/b&gt;">ดู<b>คูลดาวน์</b>ที่ไอคอนสกิลได้</li>
+                    <li data-en="Summoned Oceanus &lt;b&gt;no longer gain Oceanic Resonance&lt;/b&gt;">Oceanus ที่เรียก<b>ไม่ได้บัพ Oceanic Resonance</b> แล้ว</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btninfernalcannon-2a190154df.png" alt="War Machine" onerror="this.parentElement.innerHTML='<div class=img-fallback>💣</div>'"></div>
+                <div>
+                    <div class="card-name">War Machine</div>
+                    <div class="card-type" data-en="War Machine">War Machine</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;Fires sooner after aiming&lt;/b&gt;, so it switches targets without shooting less often">ปรับให้<b>ยิงไวขึ้นหลังเล็งเป้า</b> ลดอาการเปลี่ยนเป้าไปมาแล้วไม่ยอมยิง</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 12 ─────────── -->
+<section class="section reveal" id="s12">
+    <div class="section-header">
+        <div class="section-number">12</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Map">แมพ</h2>
+            <div class="section-subtitle">Map</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🌳</div></div>
+                <div>
+                    <div class="card-name" data-en="Map ground">พื้นแมพ</div>
+                    <div class="card-type" data-en="Map theme">ธีมแมพ</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Ground: snow theme → &lt;b&gt;the original green grass&lt;/b&gt;">พื้นแมพ: ธีมหิมะ → <b>หญ้าเขียวแบบเดิม</b></li>
+                    <li data-en="Light: always night → &lt;b&gt;day and night cycle&lt;/b&gt;">แสง: กลางคืนตลอด → <b>กลางวันสลับกลางคืน</b></li>
+                    <li data-en="Minimap: snow → &lt;b&gt;original green&lt;/b&gt;">มินิแมพ: หิมะ → <b>เขียวแบบเดิม</b></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+
+<script src="../../assets/js/nav.js?v=7e7d7ae5" defer></script>
+<script src="../../assets/js/reveal.js?v=19990738" defer></script>
+<script src="../../assets/js/toc.js?v=16e254ea" defer></script>
+<script src="../../assets/js/img-fallback.js?v=030f9fc7" defer></script>
+
+<script src="../../assets/js/tilt.js?v=e7356e05" defer></script>
+<script type="module" src="../../assets/js/scene3d.js?v=bb5a3885"></script>
+
+</body>
+</html>
