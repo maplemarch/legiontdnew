@@ -100,7 +100,7 @@
 /* เลือกแพตช์ของข้อมูลวิกิ: ?patch=2.8 หรือที่จำไว้ (ค่าเริ่มต้น = แพตช์ที่ปล่อยแล้ว)
    ค่าที่จำไว้ผูกกับแพตช์ปัจจุบัน (คีย์มีเลขแพตช์) ปล่อยแพตช์ใหม่แล้วทุกคนเริ่มที่แพตช์ใหม่ ไม่ค้างแพตช์เก่า */
 (function () {
-    var CUR = '2.9g', ok = { '2.9g': 1, '2.9f': 1, '3.0': 1 }, p = null;
+    var CUR = '3.0', ok = { '3.0': 1, '2.9f': 1 }, p = null;
     window.LTD_PATCH_KEY = 'ltd-wiki-patch:' + CUR;
     try { p = new URLSearchParams(location.search).get('patch'); } catch (e) {}
     if (!ok[p]) { try { p = localStorage.getItem(window.LTD_PATCH_KEY); } catch (e) {} }
@@ -112,14 +112,13 @@
         <button type="button" class="pp-btn" id="pp-btn" aria-haspopup="listbox" aria-expanded="false">
             <i class="ph ph-git-branch" aria-hidden="true"></i>
             <span class="pp-label" data-en="Patch">แพตช์</span>
-            <span class="pp-cur" id="pp-cur">2.9g</span>
+            <span class="pp-cur" id="pp-cur">3.0</span>
             <span class="pp-badge" id="pp-badge" hidden data-en="not released">ยังไม่ปล่อย</span>
             <i class="ph ph-caret-down pp-caret" aria-hidden="true"></i>
         </button>
         <ul class="pp-menu" id="pp-menu" role="listbox" hidden>
-            <li role="option" class="pp-opt" data-patch="2.9g"><span class="pp-opt-name">2.9g</span><span class="pp-opt-sub" data-en="Current release">แพตช์ปัจจุบัน</span></li>
+            <li role="option" class="pp-opt" data-patch="3.0"><span class="pp-opt-name">3.0</span><span class="pp-opt-sub" data-en="Latest release">แพตช์ล่าสุด</span></li>
             <li role="option" class="pp-opt" data-patch="2.9f"><span class="pp-opt-name">2.9f</span><span class="pp-opt-sub" data-en="Previous release">แพตช์ก่อนหน้า</span></li>
-            <li role="option" class="pp-opt" data-patch="3.0"><span class="pp-opt-name">3.0</span><span class="pp-opt-sub" data-en="Separate from 2.9">แยกจากสาย 2.9</span></li>
         </ul>
     </div>
 </div>
@@ -306,7 +305,7 @@
                 </table>
     </div>
 </template>
-<script>/* ตารางมานา: 2.9g กับ 3.0 ใช้ส่วน #mana เดิม, 2.9f ใช้ template mana-29f */
+<script>/* ตารางมานา: 3.0 ใช้ส่วน #mana เดิม, 2.9f ใช้ template mana-29f */
 if (window.LTD_PATCH === '2.9f') document.getElementById('mana').innerHTML = document.getElementById('mana-29f').innerHTML;</script>
 
 <section class="section" id="damage" aria-labelledby="damage-title" style="margin-top: var(--space-900);">
@@ -380,7 +379,7 @@ if (window.LTD_PATCH === '2.9f') document.getElementById('mana').innerHTML = doc
 
 <section class="section" id="economy" aria-labelledby="economy-title" style="margin-top: var(--space-900);">
     <h2 class="section-heading" id="economy-title" data-en="Economy">การเงิน</h2>
-    <p class="section-lede" data-en="Where gold and lumber come from, and how much you get from each source (2.9g and 3.0)">ทองและไม้ได้มาจากทางไหน และได้เท่าไหร่ (2.9g และ 3.0)</p>
+    <p class="section-lede" data-en="Where gold and lumber come from, and how much you get from each source (3.0)">ทองและไม้ได้มาจากทางไหน และได้เท่าไหร่ (3.0)</p>
     <div class="shop-grid">
         <article class="shop-card">
             <div class="shop-head">
@@ -446,7 +445,7 @@ if (window.LTD_PATCH === '2.9f') document.getElementById('mana').innerHTML = doc
                 <div class="shop-name" data-en="Challenge Champion">ท้าแชมเปี้ยน</div>
             </div>
             <ul class="shop-bullets">
-                <li data-en="Waves 1–10: wave × 15 · Waves 10–19: wave × 20">เวฟ 1–10: เลขเวฟ × 15 · เวฟ 10–19: เลขเวฟ × 20</li>
+                <li data-en="Waves 1–19: wave number × 15">เวฟ 1–19: เลขเวฟ × 15</li>
                 <li data-en="Challenging in a row gives a stack bonus of (stack − 1) × 7">ท้าติดกันได้โบนัส stack (stack − 1) × 7</li>
                 <li data-en="Half gold if the Champion leaks (see Champion)">แชมเปี้ยนหลุดเลน ได้ทองครึ่งเดียว (ดูหมวดแชมเปี้ยน)</li>
             </ul>
@@ -572,8 +571,8 @@ if (window.LTD_PATCH === '2.9f') document.getElementById('mana').innerHTML = doc
 <script src="../assets/js/nav.js?v=7e7d7ae5" defer></script>
 <script src="../assets/js/reveal.js?v=19990738" defer></script>
 <script src="../assets/js/toc.js?v=16e254ea" defer></script>
-<script src="../assets/js/units.js?v=017c04ec" defer></script>
-<script src="../assets/js/game.js?v=e6ddb7af" defer></script>
+<script src="../assets/js/units.js?v=315b9c62" defer></script>
+<script src="../assets/js/game.js?v=194d630f" defer></script>
 
 <script src="../assets/js/tilt.js?v=e7356e05" defer></script>
 <script type="module" src="../assets/js/scene3d.js?v=bb5a3885"></script>
