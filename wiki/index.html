@@ -19,8 +19,8 @@
     <link rel="stylesheet" href="../assets/css/base.css?v=ca092192">
     <script src="../assets/js/i18n.js?v=22cbfaa5"></script>
     <link rel="stylesheet" href="../assets/css/landing.css?v=c60f8aad">
-    <link rel="stylesheet" href="../assets/css/units.css?v=e1fa282f">
-    <link rel="stylesheet" href="../assets/css/game.css?v=29cf931c">
+    <link rel="stylesheet" href="../assets/css/units.css?v=e5a94c2c">
+    <link rel="stylesheet" href="../assets/css/game.css?v=e011185c">
     <style>
         .mana-wrap { overflow-x: auto; border: 1px solid var(--border-color); border-radius: var(--radius-xl); background: var(--bg-card); }
         #mana .mana-wrap .data-table { margin: 0; }
@@ -100,7 +100,7 @@
 /* เลือกแพตช์ของข้อมูลวิกิ: ?patch=2.8 หรือที่จำไว้ (ค่าเริ่มต้น = แพตช์ที่ปล่อยแล้ว)
    ค่าที่จำไว้ผูกกับแพตช์ปัจจุบัน (คีย์มีเลขแพตช์) ปล่อยแพตช์ใหม่แล้วทุกคนเริ่มที่แพตช์ใหม่ ไม่ค้างแพตช์เก่า */
 (function () {
-    var CUR = '3.0', ok = { '3.0': 1, '2.9f': 1 }, p = null;
+    var CUR = '3.0a', ok = { '3.0a': 1, '3.0': 1, '2.9f': 1 }, p = null;
     window.LTD_PATCH_KEY = 'ltd-wiki-patch:' + CUR;
     try { p = new URLSearchParams(location.search).get('patch'); } catch (e) {}
     if (!ok[p]) { try { p = localStorage.getItem(window.LTD_PATCH_KEY); } catch (e) {} }
@@ -112,12 +112,13 @@
         <button type="button" class="pp-btn" id="pp-btn" aria-haspopup="listbox" aria-expanded="false">
             <i class="ph ph-git-branch" aria-hidden="true"></i>
             <span class="pp-label" data-en="Patch">แพตช์</span>
-            <span class="pp-cur" id="pp-cur">3.0</span>
+            <span class="pp-cur" id="pp-cur">3.0a</span>
             <span class="pp-badge" id="pp-badge" hidden data-en="not released">ยังไม่ปล่อย</span>
             <i class="ph ph-caret-down pp-caret" aria-hidden="true"></i>
         </button>
         <ul class="pp-menu" id="pp-menu" role="listbox" hidden>
-            <li role="option" class="pp-opt" data-patch="3.0"><span class="pp-opt-name">3.0</span><span class="pp-opt-sub" data-en="Latest release">แพตช์ล่าสุด</span></li>
+            <li role="option" class="pp-opt" data-patch="3.0a"><span class="pp-opt-name">3.0a</span><span class="pp-opt-sub" data-en="Latest release">แพตช์ล่าสุด</span></li>
+            <li role="option" class="pp-opt" data-patch="3.0"><span class="pp-opt-name">3.0</span><span class="pp-opt-sub" data-en="Previous release">แพตช์ก่อนหน้า</span></li>
             <li role="option" class="pp-opt" data-patch="2.9f"><span class="pp-opt-name">2.9f</span><span class="pp-opt-sub" data-en="Previous release">แพตช์ก่อนหน้า</span></li>
         </ul>
     </div>
@@ -305,7 +306,7 @@
                 </table>
     </div>
 </template>
-<script>/* ตารางมานา: 3.0 ใช้ส่วน #mana เดิม, 2.9f ใช้ template mana-29f */
+<script>/* ตารางมานา: 3.0 และ 3.0a ใช้ส่วน #mana เดิม, 2.9f ใช้ template mana-29f */
 if (window.LTD_PATCH === '2.9f') document.getElementById('mana').innerHTML = document.getElementById('mana-29f').innerHTML;</script>
 
 <section class="section" id="damage" aria-labelledby="damage-title" style="margin-top: var(--space-900);">
@@ -379,7 +380,7 @@ if (window.LTD_PATCH === '2.9f') document.getElementById('mana').innerHTML = doc
 
 <section class="section" id="economy" aria-labelledby="economy-title" style="margin-top: var(--space-900);">
     <h2 class="section-heading" id="economy-title" data-en="Economy">การเงิน</h2>
-    <p class="section-lede" data-en="Where gold and lumber come from, and how much you get from each source (3.0)">ทองและไม้ได้มาจากทางไหน และได้เท่าไหร่ (3.0)</p>
+    <p class="section-lede" data-en="Where gold and lumber come from, and how much you get from each source (3.0a)">ทองและไม้ได้มาจากทางไหน และได้เท่าไหร่ (3.0a)</p>
     <div class="shop-grid">
         <article class="shop-card">
             <div class="shop-head">
@@ -569,13 +570,13 @@ if (window.LTD_PATCH === '2.9f') document.getElementById('mana').innerHTML = doc
 </dialog>
 
 <script src="../assets/js/nav.js?v=7e7d7ae5" defer></script>
-<script src="../assets/js/reveal.js?v=19990738" defer></script>
-<script src="../assets/js/toc.js?v=16e254ea" defer></script>
-<script src="../assets/js/units.js?v=315b9c62" defer></script>
-<script src="../assets/js/game.js?v=194d630f" defer></script>
+<script src="../assets/js/reveal.js?v=83d44a11" defer></script>
+<script src="../assets/js/toc.js?v=b417fc90" defer></script>
+<script src="../assets/js/units.js?v=5ed9ebc8" defer></script>
+<script src="../assets/js/game.js?v=c06cb3ad" defer></script>
 
-<script src="../assets/js/tilt.js?v=e7356e05" defer></script>
-<script type="module" src="../assets/js/scene3d.js?v=bb5a3885"></script>
+<script src="../assets/js/tilt.js?v=fed32629" defer></script>
+<script type="module" src="../assets/js/scene3d.js?v=2347e136"></script>
 
 </body>
 </html>

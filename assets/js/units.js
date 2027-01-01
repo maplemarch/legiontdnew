@@ -75,10 +75,11 @@
             if (stage === 'base' && !u.base) return false;
             if (stage && stage !== 'base' && String(u.stage) !== stage) return false;
             if (!q) return true;
-            // ค้นได้ทั้งชื่อ รหัสในเกม และชื่อสกิล
+            // ค้นได้ทั้งชื่อ รหัสในเกม ชื่อสกิล และชื่อร่าง
             return u.name.toLowerCase().includes(q)
                 || u.id.toLowerCase().includes(q)
-                || u.skills.some((s) => s.name.toLowerCase().includes(q));
+                || u.skills.some((s) => s.name.toLowerCase().includes(q))
+                || (u.forms ? u.forms.cols.some((c) => c.toLowerCase().includes(q)) : false);
         });
 
         render(list);
@@ -101,6 +102,20 @@
                     <span>${esc(u.name)}</span>
                     ${u.tier ? `<span class="unit-link-tier">${esc(tierLabel(u.tier))}</span>` : ''}
                 </button>`;
+    };
+
+    /* ตัวที่เปลี่ยนร่างหรือเลือกโหมดได้: เทียบค่าของทุกร่าง ค่าที่เขียน "ไทย|English" เลือกตามภาษา */
+    const formsHtml = (f) => {
+        if (!f) return '';
+        const cell = (v) => { const [th, en] = String(v).split('|'); return esc(en === undefined ? th : t(th, en)); };
+        return `<div class="unit-forms">
+                <h4 class="unit-detail-sub"><i class="ph ph-swap" aria-hidden="true"></i> ${t('ร่างและโหมด', 'Forms and modes')}</h4>
+                <div class="unit-forms-wrap"><table>
+                    <thead><tr><td></td>${f.cols.map((c) => `<th scope="col">${cell(c)}</th>`).join('')}</tr></thead>
+                    <tbody>${f.rows.map(([th, en, ...v]) => `<tr><th scope="row">${esc(t(th, en))}</th>${v.map((x) => `<td>${cell(x)}</td>`).join('')}</tr>`).join('')}</tbody>
+                </table></div>
+                <p class="unit-forms-note">${esc(t(f.th, f.en))}</p>
+            </div>`;
     };
 
     const openUnit = (id, keepScroll = false) => {
@@ -147,6 +162,7 @@
             </div>
 
             <div class="unit-stat-grid">${stats}</div>
+            ${formsHtml(u.forms)}
 
             <div class="unit-detail-cols">
                 <div>
@@ -215,7 +231,7 @@
     });
 
     /* ── โหลดข้อมูล ── */
-    fetch({ '2.9f': '../assets/data/units-29f.json?v=f272a884' }[window.LTD_PATCH] || '../assets/data/units-30.json?v=5339a9f6')
+    fetch({ '3.0': '../assets/data/units-30.json?v=5339a9f6', '2.9f': '../assets/data/units-29f.json?v=f272a884' }[window.LTD_PATCH] || '../assets/data/units-30a.json?v=3295fc0b')
         .then((r) => {
             if (!r.ok) throw new Error(t('โหลดข้อมูลไม่สำเร็จ ', 'Load failed ') + r.status);
             return r.json();

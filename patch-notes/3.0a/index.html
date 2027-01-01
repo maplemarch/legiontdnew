@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Patch Notes 3.0a — Legion TD NewEdition">Patch Notes 3.0a — Legion TD NewEdition</title>
+    <meta name="description" content="Legion TD NewEdition 3.0a ค่าเก่าและค่าใหม่ของ Crusader สายหอก Hydra Leviathan Alpha Male Broken Juggernaut บัพสุ่ม Tough Creeps และแก้หลุดจากห้อง">
+    <link rel="canonical" href="https://ltdnew.online/patch-notes/3.0a/">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Patch Notes 3.0a — Legion TD NewEdition">
+    <meta property="og:description" content="Crusader สายหอก · Hydra · Leviathan · Tough Creeps · แก้หลุดจากห้อง">
+    <meta property="og:image" content="https://ltdnew.online/assets/img/og-cover.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/img/favicon.svg?v=6537390b" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+    <link rel="stylesheet" href="../../assets/css/base.css?v=ca092192">
+    <script src="../../assets/js/i18n.js?v=22cbfaa5"></script>
+    <link rel="stylesheet" href="../../assets/css/patch-notes.css?v=bc771417">
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-en="Skip to main content">ข้ามไปเนื้อหาหลัก</a>
+
+<div class="scene3d scene3d-ambient" data-scene="ambient" data-circle="center" aria-hidden="true"></div>
+
+<!-- ===== เมนูหลัก ===== -->
+<nav class="site-nav" aria-label="เมนูหลัก" data-en-aria-label="Main menu">
+    <div class="site-nav-inner">
+        <a class="nav-brand" href="../../">
+            <span class="nav-brand-mark" aria-hidden="true"><i class="ph ph-sword"></i></span>
+            Legion TD NE
+        </a>
+        <ul class="nav-links">
+            <li><a class="nav-link" href="../../" data-en="Home">หน้าแรก</a></li>
+            <li><a class="nav-link" href="../../wiki/" data-en="Wiki">วิกิ</a></li>
+            <li><a class="nav-link" href="../" aria-current="page" data-en="Patch">แพตช์</a></li>
+            <li><a class="nav-link" href="../../download/" data-en="Download">ดาวน์โหลด</a></li>
+
+            <li><a class="nav-link" href="../../addon/" data-en="Add-ons">แอดออน</a></li>
+            <li><a class="nav-link" href="../../contact/" data-en="Contact">ติดต่อ</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a class="btn btn-ghost btn-sm nav-cta" href="https://wc3th.com" target="_blank" rel="noopener">
+                WC3TH
+                <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-overlay" aria-label="เปิดเมนู" data-en-aria-label="Open menu">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<div class="nav-overlay" id="nav-overlay" aria-hidden="true">
+    <ul class="nav-overlay-list">
+        <li><a href="../../" data-en="Home">หน้าแรก</a></li>
+        <li><a href="../../wiki/" data-en="Wiki">วิกิ</a></li>
+        <li><a href="../" aria-current="page" data-en="Patch">แพตช์</a></li>
+        <li><a href="../../download/" data-en="Download">ดาวน์โหลด</a></li>
+
+        <li><a href="../../addon/" data-en="Add-ons">แอดออน</a></li>
+        <li><a href="../../contact/" data-en="Contact">ติดต่อ</a></li>
+        <li><a href="https://wc3th.com" target="_blank" rel="noopener">WC3TH</a></li>
+    </ul>
+</div>
+
+<nav class="toc-nav" aria-label="สารบัญแพตช์" data-en-aria-label="Patch contents">
+    <div class="toc-nav-inner">
+        <a class="toc-back" href="../" aria-label="กลับไปหน้าแพตช์ทั้งหมด" data-en-aria-label="Back to all patches" title="แพตช์ทั้งหมด" data-en-title="All patches">
+            <i class="ph ph-arrow-left" aria-hidden="true"></i>
+            <span data-en="All patches">แพตช์ทั้งหมด</span>
+        </a>
+        <div class="toc-links">
+            <a href="#s1" class="toc-link active" data-en="🎲 Random Buff">🎲 โหมดสุ่มบัพ</a>
+            <a href="#s2" class="toc-link" data-en="🖥️ Screen">🖥️ หน้าจอ</a>
+            <a href="#s3" class="toc-link" data-en="⬆️ Buffs">⬆️ บัพ</a>
+            <a href="#s4" class="toc-link" data-en="⬇️ Nerfs">⬇️ เนิฟ</a>
+            <a href="#s5" class="toc-link" data-en="🔧 Adjust">🔧 ปรับ</a>
+            <a href="#s6" class="toc-link" data-en="👾 Creeps">👾 ครีป</a>
+            <a href="#s7" class="toc-link" data-en="🐞 Bug fixes">🐞 แก้บัค</a>
+        </div>
+    </div>
+</nav>
+<main class="content-wrapper" id="main">
+
+<header class="patch-intro">
+    <h1 class="patch-intro-title" data-en="LTD Patch 3.0a">LTD Patch 3.0a</h1>
+    <p class="patch-intro-meta" data-en="1 January 2027 · old values are from 3.0">1 มกราคม 2570 · ค่าเก่าในหน้านี้คือ 3.0</p>
+    <p class="patch-intro-meta" data-en="Same &lt;b&gt;LtdNative.mix&lt;/b&gt; as 3.0, no new download of it">ใช้ <b>LtdNative.mix</b> ตัวเดิมของ 3.0 ไม่ต้องโหลดใหม่</p>
+</header>
+
+<!-- ─────────── SECTION 1 ─────────── -->
+<section class="section reveal" id="s1">
+    <div class="section-header">
+        <div class="section-number">1</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Random Buff">โหมดสุ่มบัพ</h2>
+            <div class="section-subtitle">Random Buff Mode</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>💀</div></div>
+                <div>
+                    <div class="card-name">Tough Creeps</div>
+                    <div class="card-type" data-en="New bad buff">บัพเสีย ตัวใหม่</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Creeps of every wave get &lt;b&gt;+5% HP&lt;/b&gt; and &lt;b&gt;+5% damage&lt;/b&gt;">ครีปทุกเวฟ<b>เลือด +5%</b> และ<b>ดาเมจ +5%</b></li>
+                    <li data-en="The bosses of the final wave too">รวมบอสเวฟสุดท้ายด้วย</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🚫</div></div>
+                <div>
+                    <div class="card-name">Closed Map</div>
+                    <div class="card-type" data-en="Removed">เอาออกแล้ว</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;Closed Map&lt;/b&gt; is out, &lt;b&gt;Tough Creeps&lt;/b&gt; takes its place">เอา <b>Closed Map</b> ออก ใส่ <b>Tough Creeps</b> แทน</li>
+                    <li data-en="Still &lt;b&gt;11 buffs&lt;/b&gt; with equal odds">ยังสุ่มจาก <b>11 แบบ</b> โอกาสเท่ากัน</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🗺️</div></div>
+                <div>
+                    <div class="card-name">Map Revealed</div>
+                    <div class="card-type" data-en="Numbers too">เห็นเลขด้วย</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="The player board &lt;b&gt;shows the numbers of both teams&lt;/b&gt; (before: ? for the other team)">ตารางผู้เล่น<b>โชว์เลขทั้งสองทีม</b> (เดิมทีมตรงข้ามขึ้น ?)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 2 ─────────── -->
+<section class="section reveal" id="s2">
+    <div class="section-header">
+        <div class="section-number">2</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Screen">หน้าจอ</h2>
+            <div class="section-subtitle">Screen</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🖼️</div></div>
+                <div>
+                    <div class="card-name" data-en="Mode screen">หน้าเลือกโหมด</div>
+                    <div class="card-type" data-en="Screen">หน้าจอ</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Only the &lt;b&gt;host&lt;/b&gt; sees it">ขึ้นเฉพาะจอของ <b>Host</b> คนอื่นไม่บัง</li>
+                    <li data-en="&lt;b&gt;Random Buff Mode&lt;/b&gt; is the first one"><b>Random Buff Mode</b> อยู่อันแรก</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>👾</div></div>
+                <div>
+                    <div class="card-name" data-en="Wave window">หน้าต่างเวฟ</div>
+                    <div class="card-type" data-en="Screen">หน้าจอ</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;Magic Resist&lt;/b&gt;: how much skill damage the creeps block"><b>Magic Resist</b>: ครีปกันดาเมจสกิลกี่ %</li>
+                    <li data-en="&lt;b&gt;Bonus Wave&lt;/b&gt; and &lt;b&gt;Bonus CC&lt;/b&gt; have their own lines"><b>Bonus Wave</b> กับ <b>Bonus CC</b> แยกบรรทัดกัน</li>
+                    <li data-en="Icon at Bonus CC: &lt;b&gt;tick&lt;/b&gt; = the Champion is dead · &lt;b&gt;cross&lt;/b&gt; = not yet">ไอคอนหน้า Bonus CC: <b>ติ๊กถูก</b> = ฆ่า Champion แล้ว · <b>กากบาท</b> = ยัง</li>
+                    <li data-en="&lt;b&gt;From King&lt;/b&gt;: your share of what the Kings kill"><b>From King</b>: ส่วนแบ่งทองที่คิงฆ่า</li>
+                    <li data-en="&lt;b&gt;Total&lt;/b&gt;: the gold you get at the end of the wave, without the gold for kills"><b>Total</b>: ทองที่ได้ตอนจบเวฟ ไม่นับทองฆ่าครีป</li>
+                    <li data-en="&lt;b&gt;Gold after wave&lt;/b&gt;: your gold after this wave, live"><b>Gold after wave</b>: จบเวฟจะเหลือทองเท่าไร อัปเดตสด</li>
+                    <li data-en="After a wave its gold &lt;b&gt;stays for 10 seconds&lt;/b&gt;, then the next wave is shown">จบเวฟแล้ว<b>ค้างยอดไว้ 10 วินาที</b> ก่อนเปลี่ยนเป็นเวฟถัดไป</li>
+                    <li data-en="A &lt;b&gt;PvP&lt;/b&gt; page between wave 10 and 11">มีหน้า <b>PvP</b> ระหว่างเวฟ 10 กับ 11</li>
+                    <li data-en="&lt;b&gt;Show&lt;/b&gt; button under the window: hide the parts you do not need">ปุ่ม <b>Show</b> ใต้หน้าต่าง: เลือกซ่อนส่วนที่ไม่อยากเห็น</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>📋</div></div>
+                <div>
+                    <div class="card-name" data-en="Player board">ตารางผู้เล่น</div>
+                    <div class="card-type" data-en="Screen">หน้าจอ</div>
+                </div>
+                <span class="tag tag-new" style="margin-left:auto;">NEW</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="The last row shows &lt;b&gt;how many creeps each team leaked&lt;/b&gt; this wave">แถวล่างบอก<b>จำนวนครีปหลุดของแต่ละทีม</b>ในเวฟนั้น</li>
+                    <li data-en="Point at the Random Buff sign: the buff you got is &lt;b&gt;green&lt;/b&gt;">เอาเมาส์ชี้ป้าย Random Buff: บัพที่ได้เป็น<b>สีเขียว</b></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>⚙️</div></div>
+                <div>
+                    <div class="card-name" data-en="Settings window">หน้าตั้งค่า</div>
+                    <div class="card-type" data-en="Settings">ตั้งค่า</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;Your settings stay&lt;/b&gt; after you close the game"><b>จำค่าที่ตั้งไว้</b> ปิดเกมแล้วเปิดใหม่ก็ยังอยู่</li>
+                    <li data-en="&lt;b&gt;Light graphics&lt;/b&gt; are on from the start, turn them off in Settings"><b>ภาพเบา</b>เปิดให้ตั้งแต่เริ่ม ปิดได้ในหน้าตั้งค่า</li>
+                    <li data-en="&lt;b&gt;FPS and memory&lt;/b&gt; are always shown at the top right"><b>FPS และแรม</b>โชว์ตลอดที่มุมขวาบน</li>
+                    <li data-en="Two language buttons: &lt;b&gt;ไทย&lt;/b&gt; / &lt;b&gt;ENG&lt;/b&gt;">ปุ่มภาษาแยกเป็น 2 ปุ่ม <b>ไทย</b> / <b>ENG</b></li>
+                    <li data-en="Wide screen (-wide) is removed">เอาจอกว้าง (-wide) ออก</li>
+                    <li data-en="The mouse wheel is the normal zoom of the game again">ล้อเมาส์กลับเป็นซูมปกติของเกม</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 3 ─────────── -->
+<section class="section reveal" id="s3">
+    <div class="section-header">
+        <div class="section-number">3</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Buffs">บัพ</h2>
+            <div class="section-subtitle">Buffs</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnstromgardefootman-3f5bc76801.png" alt="Crusader (Spear)" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Crusader (Spear)</div>
+                    <div class="card-type" data-en="Weapon Mode: Spear">Weapon Mode: หอก</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;Spear is for damage&lt;/b&gt;, Sword stays the tank with the same values"><b>หอกเป็นสายดาเมจ</b> ส่วนดาบเป็นสายแทงก์ ค่าเท่าเดิม</li>
+                    <li data-en="Damage: &lt;span class=&quot;old-val&quot;&gt;52-60&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;110-120&lt;/b&gt;&lt;/span&gt;">ดาเมจ: <span class="old-val">52-60</span> <span class="arrow">→</span> <span class="new-val-up"><b>110-120</b></span></li>
+                    <li data-en="Attack every: &lt;span class=&quot;old-val&quot;&gt;0.9 s&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;0.5 s&lt;/b&gt;&lt;/span&gt;">ตีทุก: <span class="old-val">0.9 วิ</span> <span class="arrow">→</span> <span class="new-val-up"><b>0.5 วิ</b></span></li>
+                    <li data-en="Attack range: &lt;span class=&quot;old-val&quot;&gt;400&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;500&lt;/b&gt;&lt;/span&gt;">ระยะตี: <span class="old-val">400</span> <span class="arrow">→</span> <span class="new-val-up"><b>500</b></span></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;1620&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;800&lt;/b&gt;&lt;/span&gt;">เลือด: <span class="old-val">1620</span> <span class="arrow">→</span> <span class="new-val-down"><b>800</b></span></li>
+                    <li data-en="Reduce: &lt;span class=&quot;old-val&quot;&gt;yes&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;no&lt;/b&gt;&lt;/span&gt;">Reduce: <span class="old-val">มี</span> <span class="arrow">→</span> <span class="new-val-down"><b>ไม่มี</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnheadhunterberserker-97a57d5c50.png" alt="Alpha Male" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Alpha Male</div>
+                    <div class="card-type" data-en="Attack range">ระยะตี</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Attack range: &lt;span class=&quot;old-val&quot;&gt;500&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;600&lt;/b&gt;&lt;/span&gt;">ระยะตี: <span class="old-val">500</span> <span class="arrow">→</span> <span class="new-val-up"><b>600</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnundeadairbarge-03e8a7ea66.png" alt="Leviathan" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Leviathan</div>
+                    <div class="card-type">Riptide Surge</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="The wave comes: &lt;span class=&quot;old-val&quot;&gt;every 7 attacks&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;every 5 attacks&lt;/b&gt;&lt;/span&gt;">คลื่นออก: <span class="old-val">ทุก 7 ครั้งที่ตี</span> <span class="arrow">→</span> <span class="new-val-up"><b>ทุก 5 ครั้งที่ตี</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnjuggernaut-1c83976f36.png" alt="Broken Juggernaut" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Broken Juggernaut</div>
+                    <div class="card-type" data-en="Damage">ดาเมจ</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Damage: &lt;span class=&quot;old-val&quot;&gt;115-131&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;151-161&lt;/b&gt;&lt;/span&gt;">ดาเมจ: <span class="old-val">115-131</span> <span class="arrow">→</span> <span class="new-val-up"><b>151-161</b></span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 4 ─────────── -->
+<section class="section reveal" id="s4">
+    <div class="section-header">
+        <div class="section-number">4</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Nerfs">เนิฟ</h2>
+            <div class="section-subtitle">Nerfs</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnbloodelfpeasant-a05da8415e.png" alt="Novice" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Novice</div>
+                    <div class="card-type" data-en="Price">ราคา</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Price: &lt;span class=&quot;old-val&quot;&gt;20&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;30&lt;/b&gt;&lt;/span&gt;">ราคา: <span class="old-val">20</span> <span class="arrow">→</span> <span class="new-val-down"><b>30</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnstromgardefootman-3f5bc76801.png" alt="Crusader" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Crusader</div>
+                    <div class="card-type" data-en="Price">ราคา</div>
+                </div>
+                <span class="tag tag-nerf" style="margin-left:auto;">NERF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Upgrade from Novice: &lt;span class=&quot;old-val&quot;&gt;110&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;150&lt;/b&gt;&lt;/span&gt;">ค่าอัพจาก Novice: <span class="old-val">110</span> <span class="arrow">→</span> <span class="new-val-down"><b>150</b></span></li>
+                    <li data-en="Total price: &lt;span class=&quot;old-val&quot;&gt;130&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;180&lt;/b&gt;&lt;/span&gt;">ราคารวม: <span class="old-val">130</span> <span class="arrow">→</span> <span class="new-val-down"><b>180</b></span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 5 ─────────── -->
+<section class="section reveal" id="s5">
+    <div class="section-header">
+        <div class="section-number">5</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Adjust">ปรับ</h2>
+            <div class="section-subtitle">Adjust</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btngreenhydra-1eddccb27a.png" alt="Hydra" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Hydra</div>
+                    <div class="card-type" data-en="Price up, stronger">แพงขึ้น แข็งขึ้น</div>
+                </div>
+                <span class="tag tag-adjust" style="margin-left:auto;">ADJUST</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Upgrade price: &lt;span class=&quot;old-val&quot;&gt;310&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;385&lt;/b&gt;&lt;/span&gt;">ค่าอัพ: <span class="old-val">310</span> <span class="arrow">→</span> <span class="new-val-down"><b>385</b></span></li>
+                    <li data-en="Total price: &lt;span class=&quot;old-val&quot;&gt;575&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;650&lt;/b&gt;&lt;/span&gt;">ราคารวม: <span class="old-val">575</span> <span class="arrow">→</span> <span class="new-val-down"><b>650</b></span></li>
+                    <li data-en="HP: &lt;span class=&quot;old-val&quot;&gt;2100&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;3000&lt;/b&gt;&lt;/span&gt;">เลือด: <span class="old-val">2100</span> <span class="arrow">→</span> <span class="new-val-up"><b>3000</b></span></li>
+                    <li data-en="&lt;b&gt;Overload&lt;/b&gt; attack speed: &lt;span class=&quot;old-val&quot;&gt;+100%&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;+200%&lt;/b&gt;&lt;/span&gt;"><b>Overload</b> ตีเร็วขึ้น: <span class="old-val">+100%</span> <span class="arrow">→</span> <span class="new-val-up"><b>+200%</b></span></li>
+                    <li data-en="&lt;b&gt;Triple Attack&lt;/b&gt;: &lt;span class=&quot;old-val&quot;&gt;every attack&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-down&quot;&gt;&lt;b&gt;75% chance per attack&lt;/b&gt;&lt;/span&gt;"><b>Triple Attack</b>: <span class="old-val">ทุกครั้งที่ตี</span> <span class="arrow">→</span> <span class="new-val-down"><b>โอกาส 75% ต่อการตี</b></span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 6 ─────────── -->
+<section class="section reveal" id="s6">
+    <div class="section-header">
+        <div class="section-number">6</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Creeps">ครีป</h2>
+            <div class="section-subtitle">Creeps</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnrockgolem-184d32c153.png" alt="Rock Golem" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Rock Golem</div>
+                    <div class="card-type" data-en="Wave 6">เวฟ 6</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Magic Resistance (less damage from skills): &lt;span class=&quot;old-val&quot;&gt;20%&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;30%&lt;/b&gt;&lt;/span&gt;">Magic Resistance (ลดดาเมจจากสกิล): <span class="old-val">20%</span> <span class="arrow">→</span> <span class="new-val-up"><b>30%</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnclockwerkgoblin-c4f430ec8e.png" alt="Clockwerk Goblin" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Clockwerk Goblin</div>
+                    <div class="card-type" data-en="Wave 11">เวฟ 11</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Magic Resistance (less damage from skills): &lt;span class=&quot;old-val&quot;&gt;20%&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;30%&lt;/b&gt;&lt;/span&gt;">Magic Resistance (ลดดาเมจจากสกิล): <span class="old-val">20%</span> <span class="arrow">→</span> <span class="new-val-up"><b>30%</b></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><img src="../../assets/img/units/btnfleshgolem-7a78dfcd9f.png" alt="Flesh Golem" onerror="this.parentElement.innerHTML='<div class=img-fallback>⚔️</div>'"></div>
+                <div>
+                    <div class="card-name">Flesh Golem</div>
+                    <div class="card-type" data-en="Wave 17">เวฟ 17</div>
+                </div>
+                <span class="tag tag-buff" style="margin-left:auto;">BUFF</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Magic Resistance (less damage from skills): &lt;span class=&quot;old-val&quot;&gt;20%&lt;/span&gt; &lt;span class=&quot;arrow&quot;&gt;→&lt;/span&gt; &lt;span class=&quot;new-val-up&quot;&gt;&lt;b&gt;30%&lt;/b&gt;&lt;/span&gt;">Magic Resistance (ลดดาเมจจากสกิล): <span class="old-val">20%</span> <span class="arrow">→</span> <span class="new-val-up"><b>30%</b></span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────── SECTION 7 ─────────── -->
+<section class="section reveal" id="s7">
+    <div class="section-header">
+        <div class="section-number">7</div>
+        <div class="section-title-group">
+            <h2 class="section-title" data-en="Bug fixes">แก้บัค</h2>
+            <div class="section-subtitle">Bug fixes</div>
+        </div>
+    </div>
+
+    <div class="subsection">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🔌</div></div>
+                <div>
+                    <div class="card-name" data-en="Disconnects">หลุดจากห้อง</div>
+                    <div class="card-type" data-en="All modes">ทุกโหมด</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="&lt;b&gt;Players were disconnected when they turned the mouse wheel&lt;/b&gt;: fixed"><b>หมุนล้อเมาส์แล้วหลุดจากห้อง</b> แก้แล้ว</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🔮</div></div>
+                <div>
+                    <div class="card-name" data-en="Magic attacks">โจมตีแบบ Magic</div>
+                    <div class="card-type" data-en="Against magic immune units">ใส่ตัวที่กันเวท</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Hits units that are &lt;b&gt;immune to magic&lt;/b&gt; again, like Kraken and Behemoth">ตีโดน<b>ตัวที่กันเวท</b>แล้ว เช่น Kraken และ Behemoth</li>
+                    <li data-en="In 3.0 these attacks did nothing">เดิมใน 3.0 ตีไม่เข้า</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><div class=img-fallback>🧰</div></div>
+                <div>
+                    <div class="card-name" data-en="Other">อื่นๆ</div>
+                    <div class="card-type" data-en="General">ทั่วไป</div>
+                </div>
+                <span class="tag tag-fix" style="margin-left:auto;">FIX</span>
+            </div>
+            <div class="card-body">
+                <ul>
+                    <li data-en="Bug fixes">แก้บัค</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+
+<script src="../../assets/js/nav.js?v=7e7d7ae5" defer></script>
+<script src="../../assets/js/reveal.js?v=83d44a11" defer></script>
+<script src="../../assets/js/toc.js?v=b417fc90" defer></script>
+<script src="../../assets/js/img-fallback.js?v=030f9fc7" defer></script>
+
+<script src="../../assets/js/tilt.js?v=fed32629" defer></script>
+<script type="module" src="../../assets/js/scene3d.js?v=2347e136"></script>
+
+</body>
+</html>

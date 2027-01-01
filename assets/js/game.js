@@ -480,7 +480,7 @@
         sendDlg.querySelector('.unit-dialog-close').addEventListener('click', () => sendDlg.close());
     }
 
-    fetch({ '2.9f': '../assets/data/game-29f.json?v=255ba2ed' }[window.LTD_PATCH] || '../assets/data/game-30.json?v=f43a202b')
+    fetch({ '3.0': '../assets/data/game-30.json?v=f43a202b', '2.9f': '../assets/data/game-29f.json?v=255ba2ed' }[window.LTD_PATCH] || '../assets/data/game-30a.json?v=16088bce')
         .then((r) => r.json())
         .then((g) => {
             data = g;
