@@ -157,12 +157,13 @@
     <h2 class="section-heading" id="map-title" data-en="Map">แผนที่</h2>
     <p class="section-lede" data-en="Map layout: two lanes, with the King's base in the middle">ผังแผนที่ของเวอร์ชัน <span data-game-version>2.8</span> เลนสองข้าง ฐาน King อยู่กลาง</p>
     <figure class="map-card reveal">
-        <img src="../assets/img/map-preview.jpg?v=5c470d2c"
+        <img id="map-pic" src="../assets/img/map-30a.jpg?v=c41a3b16"
              alt="ผังแผนที่ Legion TD NewEdition มองจากด้านบน เห็นเลนสองข้างและฐาน King กลางแผนที่"
              data-en-alt="Top-down layout of the Legion TD NewEdition map, showing the two lanes and the King's base in the middle"
              width="256" height="256" loading="lazy" decoding="async">
         <figcaption>Legion TD NewEdition <span data-game-version>2.8</span></figcaption>
     </figure>
+    <script>/* รูปแมพตามแพตช์ที่เลือก */ if (window.LTD_PATCH === '2.9f') document.getElementById('map-pic').src = '../assets/img/map-29f.jpg?v=22ae6c17';</script>
 </section>
 
 <section class="section" id="unit" aria-labelledby="unit-title" style="margin-top: var(--space-900);">
@@ -572,8 +573,8 @@ if (window.LTD_PATCH === '2.9f') document.getElementById('mana').innerHTML = doc
 <script src="../assets/js/nav.js?v=7e7d7ae5" defer></script>
 <script src="../assets/js/reveal.js?v=83d44a11" defer></script>
 <script src="../assets/js/toc.js?v=b417fc90" defer></script>
-<script src="../assets/js/units.js?v=5ed9ebc8" defer></script>
-<script src="../assets/js/game.js?v=c06cb3ad" defer></script>
+<script src="../assets/js/units.js?v=e1484097" defer></script>
+<script src="../assets/js/game.js?v=4e9ecb4b" defer></script>
 
 <script src="../assets/js/tilt.js?v=fed32629" defer></script>
 <script type="module" src="../assets/js/scene3d.js?v=2347e136"></script>
